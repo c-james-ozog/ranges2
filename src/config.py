@@ -111,15 +111,17 @@ CONTRACTS: list[Contract] = [
     {"commodity": "Heating Oil",      "symbol": "HOH27.NYM",   "base_symbol": "HOH27", "month": "Mar27", "roll_date": "2026-11-20"},
     {"commodity": "Heating Oil",      "symbol": "HOZ26.NYM",   "base_symbol": "HOZ26", "month": "Dec", "roll_date": "2026-08-24", "history_start": "2026-08-24"},
 
-    # Lean Hogs — rolled Oct->Dec on 10/22 (Oct retired; Dec was the always_show slot, now the front); Aug/Jun/Feb expired
-    {"commodity": "Lean Hogs",        "symbol": "HEZ26.CME",  "base_symbol": "HEZ26", "month": "Dec", "roll_date": "2026-10-22"},
+    # Lean Hogs — rolled Dec->Feb27 on 11/30 (hogs have no Jan contract; next listed month is Feb); Oct/Aug/Jun/Feb26 expired
+    {"commodity": "Lean Hogs",        "symbol": "HEG27.CME",  "base_symbol": "HEG27", "month": "Feb27", "roll_date": "2026-11-30"},
+    {"commodity": "Lean Hogs",        "symbol": "HEZ26.CME",  "base_symbol": "HEZ26", "month": "Dec", "roll_date": "2026-10-22", "drop_date": "2026-11-30"},
     {"commodity": "Lean Hogs",        "symbol": "HEV26.CME",  "base_symbol": "HEV26", "month": "Oct", "roll_date": "2026-07-29", "drop_date": "2026-10-22"},
     {"commodity": "Lean Hogs",        "symbol": "HEQ26.CME",  "base_symbol": "HEQ26", "month": "Aug", "roll_date": "2026-06-05"},
     {"commodity": "Lean Hogs",        "symbol": "HEM26.CME",  "base_symbol": "HEM26", "month": "Jun", "roll_date": "2026-02-14"},
     {"commodity": "Lean Hogs",        "symbol": "HEG26.CME",  "base_symbol": "HEG26", "month": "Feb", "roll_date": None},
 
-    # Live Cattle — Dec active starting 10/2, Oct active from 7/29, Aug from 6/5, Jun from 4/20, Apr from 2/14, Feb fallback
-    {"commodity": "Live Cattle",      "symbol": "LEZ26.CME",  "base_symbol": "LEZ26", "month": "Dec", "roll_date": "2026-10-01"},
+    # Live Cattle — rolled Dec->Feb27 on 11/30 (cattle have no Jan contract; next listed month is Feb); Oct from 7/29, Aug from 6/5, Jun from 4/20, Apr from 2/14, Feb26 fallback
+    {"commodity": "Live Cattle",      "symbol": "LEG27.CME",  "base_symbol": "LEG27", "month": "Feb27", "roll_date": "2026-11-30"},
+    {"commodity": "Live Cattle",      "symbol": "LEZ26.CME",  "base_symbol": "LEZ26", "month": "Dec", "roll_date": "2026-10-01", "drop_date": "2026-11-30"},
     {"commodity": "Live Cattle",      "symbol": "LEV26.CME",  "base_symbol": "LEV26", "month": "Oct", "roll_date": "2026-07-29"},
     {"commodity": "Live Cattle",      "symbol": "LEQ26.CME",  "base_symbol": "LEQ26", "month": "Aug", "roll_date": "2026-06-05"},
     {"commodity": "Live Cattle",      "symbol": "LEM26.CME",  "base_symbol": "LEM26", "month": "Jun", "roll_date": "2026-04-20"},
@@ -185,8 +187,9 @@ CONTRACTS: list[Contract] = [
     {"commodity": "Sugar",            "symbol": "SBH27.NYB",  "base_symbol": "SBH27", "month": "Mar27", "roll_date": "2026-09-15"},
     {"commodity": "Sugar",            "symbol": "SBV26.NYB",  "base_symbol": "SBV26", "month": "Oct", "roll_date": "2026-06-05"},
 
-    # US Dollar — rolled to Dec on 9/15 (Sep expired), Sep from 6/15 (quarterly cycle: Mar/Jun/Sep/Dec)
-    {"commodity": "US Dollar",        "symbol": "DXZ26.NYB",  "base_symbol": "DXZ26", "month": "Dec", "roll_date": "2026-09-15"},
+    # US Dollar — rolled Dec->Mar27 on 11/30 (quarterly cycle: Mar/Jun/Sep/Dec); Sep from 6/15
+    {"commodity": "US Dollar",        "symbol": "DXH27.NYB",  "base_symbol": "DXH27", "month": "Mar27", "roll_date": "2026-11-30"},
+    {"commodity": "US Dollar",        "symbol": "DXZ26.NYB",  "base_symbol": "DXZ26", "month": "Dec", "roll_date": "2026-09-15", "drop_date": "2026-11-30"},
     {"commodity": "US Dollar",        "symbol": "DXU26.NYB",  "base_symbol": "DXU26", "month": "Sep", "roll_date": "2026-06-15"},
     {"commodity": "US Dollar",        "symbol": "DXM26.NYB",  "base_symbol": "DXM26", "month": "Jun", "roll_date": None},
 
