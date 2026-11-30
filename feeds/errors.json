@@ -160,6 +160,10 @@
     "error": "Failed to fetch NQM26.CME after 3 attempts: HTTP Error 404: Not Found"
   },
   {
+    "symbol": "NGZ26",
+    "error": "Failed to fetch NGZ26.NYM after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
     "symbol": "NGV26",
     "error": "Failed to fetch NGV26.NYM after 3 attempts: HTTP Error 404: Not Found"
   },
