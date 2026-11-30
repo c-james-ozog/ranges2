@@ -304,6 +304,36 @@ def preprocess_rows(
 
         result.append(row)
 
+    # Inject full-bar overrides for any trading day Yahoo did not return for
+    # this symbol (e.g. a half-day/early-close session a given fetch dropped).
+    # A price_overrides entry with high+low+close ADDS the missing bar; entries
+    # that only correct an existing bar are handled in the loop above and are
+    # skipped here because their date is already present.
+    present = {ts_to_ct_date(r["timestamp"]) for r in result}
+    for od, sym_map in price_overrides.items():
+        day = sym_map.get(symbol)
+        if not day:
+            continue
+        if od in present or od > today or not is_trading_day(od):
+            continue
+        if not all(k in day for k in ("high", "low", "close")):
+            continue  # partial override can only correct an existing bar
+        try:
+            d = date.fromisoformat(od)
+        except ValueError:
+            continue
+        # Noon CT on the prior day so ts_to_ct_date() lands on `od` (same
+        # convention as build_manual_rows; DST-safe).
+        prior_noon_ct = datetime(d.year, d.month, d.day, 12, tzinfo=CT) - timedelta(days=1)
+        result.append({
+            "timestamp": int(prior_noon_ct.timestamp()),
+            "high":      float(day["high"]),
+            "low":       float(day["low"]),
+            "close":     float(day["close"]),
+        })
+        present.add(od)
+
+    result.sort(key=lambda r: r["timestamp"], reverse=True)
     return result
 
 
