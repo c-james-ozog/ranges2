@@ -2,8 +2,31 @@
   "symbol": "CTZ26",
   "commodity": "Cotton",
   "month": "Dec",
-  "updatedAt": "2026-11-30T06:34:26.156021-06:00",
+  "updatedAt": "2026-11-30T06:46:24.901722-06:00",
   "rows": [
+    {
+      "date": "2026-11-27",
+      "dailyHigh": "81.5",
+      "dailyLow": "81",
+      "dailyRange": "1.85",
+      "fullAchievement": "1.34",
+      "historicVol": "21.2%",
+      "impliedVol": "",
+      "weeklyHigh": "81.5",
+      "weeklyLow": "75.47",
+      "weeklyRange": "6.03",
+      "sectionBreak": false,
+      "dailyTarget": "1.51",
+      "nextDailyTarget": "1.07",
+      "dailyAchievement": "122.5%",
+      "weeklyTarget": "2.94",
+      "nextWeeklyTarget": "3.96",
+      "weeklyAchievement": "205.1%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 0,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "up|2"
+    },
     {
       "date": "2026-11-25",
       "dailyHigh": "79.27",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 2,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "up|2"
     },
     {
       "date": "2026-11-24",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "up|2"
     },
     {
       "date": "2026-11-23",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "up|2"
     },
     {
       "date": "2026-11-20",

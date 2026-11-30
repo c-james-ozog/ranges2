@@ -2,8 +2,31 @@
   "symbol": "LEZ26",
   "commodity": "Live Cattle",
   "month": "Dec",
-  "updatedAt": "2026-11-30T06:34:26.156021-06:00",
+  "updatedAt": "2026-11-30T06:46:24.901722-06:00",
   "rows": [
+    {
+      "date": "2026-11-27",
+      "dailyHigh": "225.25",
+      "dailyLow": "223.575",
+      "dailyRange": "1.925",
+      "fullAchievement": "2.475",
+      "historicVol": "14.1%",
+      "impliedVol": "13.0%",
+      "weeklyHigh": "226.65",
+      "weeklyLow": "223",
+      "weeklyRange": "3.65",
+      "sectionBreak": false,
+      "dailyTarget": "2.1",
+      "nextDailyTarget": "1.975",
+      "dailyAchievement": "91.7%",
+      "weeklyTarget": "8.125",
+      "nextWeeklyTarget": "5.7",
+      "weeklyAchievement": "44.9%",
+      "impliedVolTrend": "up|1",
+      "underTargetStreak": 1,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|3"
+    },
     {
       "date": "2026-11-25",
       "dailyHigh": "225.825",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "down|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-11-24",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-11-23",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-11-20",

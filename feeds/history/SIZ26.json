@@ -2,30 +2,53 @@
   "symbol": "SIZ26",
   "commodity": "Silver",
   "month": "Dec",
-  "updatedAt": "2026-11-30T06:34:26.156021-06:00",
+  "updatedAt": "2026-11-30T06:46:24.901722-06:00",
   "rows": [
     {
       "date": "2026-11-30",
       "dailyHigh": "44.605",
       "dailyLow": "43.47",
-      "dailyRange": "4.545",
-      "fullAchievement": "3.735",
-      "historicVol": "109.4%",
+      "dailyRange": "1.44",
+      "fullAchievement": "3.005",
+      "historicVol": "88.3%",
       "impliedVol": "",
       "weeklyHigh": "44.605",
-      "weeklyLow": "40.06",
-      "weeklyRange": "4.545",
+      "weeklyLow": "43.165",
+      "weeklyRange": "1.44",
       "sectionBreak": true,
-      "dailyTarget": "2.59",
-      "nextDailyTarget": "2.99",
-      "dailyAchievement": "175.5%",
-      "weeklyTarget": "",
+      "dailyTarget": "2.905",
+      "nextDailyTarget": "2.405",
+      "dailyAchievement": "49.6%",
+      "weeklyTarget": "6.74",
       "nextWeeklyTarget": "",
-      "weeklyAchievement": "",
+      "weeklyAchievement": "21.4%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 1,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "up|2"
+    },
+    {
+      "date": "2026-11-27",
+      "dailyHigh": "44.3",
+      "dailyLow": "40.59",
+      "dailyRange": "4.24",
+      "fullAchievement": "3.63",
+      "historicVol": "107.7%",
+      "impliedVol": "",
+      "weeklyHigh": "44.3",
+      "weeklyLow": "37.955",
+      "weeklyRange": "6.345",
+      "sectionBreak": false,
+      "dailyTarget": "2.59",
+      "nextDailyTarget": "2.905",
+      "dailyAchievement": "163.7%",
+      "weeklyTarget": "6.25",
+      "nextWeeklyTarget": "6.74",
+      "weeklyAchievement": "101.5%",
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "up|2"
     },
     {
       "date": "2026-11-25",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "up|2"
     },
     {
       "date": "2026-11-24",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "up|2"
     },
     {
       "date": "2026-11-23",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "up|2"
     },
     {
       "date": "2026-11-20",

@@ -2,30 +2,53 @@
   "symbol": "ZLH27",
   "commodity": "Soybean Oil",
   "month": "Mar27",
-  "updatedAt": "2026-11-30T06:34:26.156021-06:00",
+  "updatedAt": "2026-11-30T06:46:24.901722-06:00",
   "rows": [
     {
       "date": "2026-11-30",
       "dailyHigh": "60.31",
       "dailyLow": "59.81",
-      "dailyRange": "1.46",
-      "fullAchievement": "1.48",
-      "historicVol": "31.6%",
+      "dailyRange": "0.5",
+      "fullAchievement": "1.04",
+      "historicVol": "22.1%",
       "impliedVol": "",
       "weeklyHigh": "60.31",
-      "weeklyLow": "58.85",
-      "weeklyRange": "1.46",
+      "weeklyLow": "59.81",
+      "weeklyRange": "0.5",
       "sectionBreak": true,
+      "dailyTarget": "1.18",
+      "nextDailyTarget": "0.83",
+      "dailyAchievement": "42.4%",
+      "weeklyTarget": "3.48",
+      "nextWeeklyTarget": "",
+      "weeklyAchievement": "14.4%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 1,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|1"
+    },
+    {
+      "date": "2026-11-27",
+      "dailyHigh": "60.31",
+      "dailyLow": "58.91",
+      "dailyRange": "1.46",
+      "fullAchievement": "1.48",
+      "historicVol": "31.7%",
+      "impliedVol": "23.2%",
+      "weeklyHigh": "60.92",
+      "weeklyLow": "58.06",
+      "weeklyRange": "2.86",
+      "sectionBreak": false,
       "dailyTarget": "1.16",
       "nextDailyTarget": "1.18",
       "dailyAchievement": "125.9%",
-      "weeklyTarget": "",
-      "nextWeeklyTarget": "",
-      "weeklyAchievement": "",
+      "weeklyTarget": "4.14",
+      "nextWeeklyTarget": "3.48",
+      "weeklyAchievement": "69.1%",
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-11-25",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-11-24",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-11-23",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-11-20",

@@ -2,30 +2,53 @@
   "symbol": "CLH27",
   "commodity": "Crude Oil WTI",
   "month": "Mar27",
-  "updatedAt": "2026-11-30T06:34:26.156021-06:00",
+  "updatedAt": "2026-11-30T06:46:24.901722-06:00",
   "rows": [
     {
       "date": "2026-11-30",
       "dailyHigh": "82.03",
       "dailyLow": "80.32",
       "dailyRange": "1.71",
-      "fullAchievement": "2.58",
-      "historicVol": "40.7%",
+      "fullAchievement": "2.63",
+      "historicVol": "41.4%",
       "impliedVol": "",
       "weeklyHigh": "82.03",
       "weeklyLow": "80.32",
       "weeklyRange": "1.71",
       "sectionBreak": true,
-      "dailyTarget": "2.62",
-      "nextDailyTarget": "2.06",
-      "dailyAchievement": "65.3%",
-      "weeklyTarget": "",
+      "dailyTarget": "2.43",
+      "nextDailyTarget": "2.1",
+      "dailyAchievement": "70.4%",
+      "weeklyTarget": "6.19",
       "nextWeeklyTarget": "",
-      "weeklyAchievement": "",
+      "weeklyAchievement": "27.6%",
       "impliedVolTrend": "",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
+    },
+    {
+      "date": "2026-11-27",
+      "dailyHigh": "83.09",
+      "dailyLow": "80",
+      "dailyRange": "3.09",
+      "fullAchievement": "3.04",
+      "historicVol": "48.2%",
+      "impliedVol": "41.1%",
+      "weeklyHigh": "83.09",
+      "weeklyLow": "77.1",
+      "weeklyRange": "5.99",
+      "sectionBreak": false,
+      "dailyTarget": "2.62",
+      "nextDailyTarget": "2.43",
+      "dailyAchievement": "117.9%",
+      "weeklyTarget": "8.99",
+      "nextWeeklyTarget": "6.19",
+      "weeklyAchievement": "66.6%",
+      "impliedVolTrend": "down|4",
+      "underTargetStreak": 0,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-11-25",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "down|3",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-11-24",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "down|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-11-23",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-11-20",
