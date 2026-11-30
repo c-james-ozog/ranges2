@@ -8,13 +8,35 @@ plus tick-aware formatting helpers used throughout the feed builder.
 import json
 import logging
 import time
+from datetime import datetime
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
 
 from src.config import FETCH_DELAY, FETCH_MAX_RETRIES, YAHOO_INTERVAL, YAHOO_RANGE
 
 log = logging.getLogger(__name__)
+
+_ET = ZoneInfo("America/New_York")
+
+
+def _canonical_daily_ts(ts: int) -> int:
+    """
+    Snap a Yahoo daily bar's timestamp to midnight (US/Eastern) of the bar's
+    own Eastern trade date.
+
+    Yahoo stamps normal daily bars at 00:00 ET, but half-day / early-close
+    sessions (Thanksgiving Friday, Christmas Eve, July 3) — and the current
+    forming bar — are stamped at the intraday session time, e.g. 09:30 ET
+    (14:30 UTC). Downstream, ts_to_ct_date() recovers the trade date with a
+    "+1 day from Chicago" convention that only works from a ~midnight stamp, so
+    an intraday stamp lands on the NEXT calendar day and is then dropped as a
+    non-trading day. Normalising every bar to midnight ET of its own date fixes
+    the half-days while leaving already-midnight bars byte-identical.
+    """
+    d = datetime.fromtimestamp(ts, _ET)
+    return int(datetime(d.year, d.month, d.day, tzinfo=_ET).timestamp())
 
 
 # ---------------------------------------------------------------------------
@@ -82,6 +104,11 @@ def fetch_yahoo_history(symbol: str) -> list[RawRow]:
     }
 
     rows = _fetch_url(url, symbol, headers)
+
+    # Normalise each daily bar to midnight ET of its own trade date, so
+    # half-day / early-close sessions (stamped at the intraday time) are dated
+    # correctly instead of being pushed to the next day and filtered out.
+    rows = [{**r, "timestamp": _canonical_daily_ts(r["timestamp"])} for r in rows]
 
     # Detect flat data: if >50% of rows have high == low, data is bad
     # Fall back to hourly data aggregated to daily
