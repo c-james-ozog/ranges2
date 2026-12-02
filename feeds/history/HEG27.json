@@ -2,7 +2,7 @@
   "symbol": "HEG27",
   "commodity": "Lean Hogs",
   "month": "Feb27",
-  "updatedAt": "2026-12-01T10:45:45.151078-06:00",
+  "updatedAt": "2026-12-01T22:18:25.798763-06:00",
   "rows": [
     {
       "date": "2026-12-01",
@@ -10,8 +10,8 @@
       "dailyLow": "57.2",
       "dailyRange": "3.575",
       "fullAchievement": "2.375",
-      "historicVol": "50.5%",
-      "impliedVol": "",
+      "historicVol": "50.8%",
+      "impliedVol": "25.5%",
       "weeklyHigh": "60.775",
       "weeklyLow": "56",
       "weeklyRange": "4.775",
@@ -22,7 +22,7 @@
       "weeklyTarget": "4.025",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "118.6%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|1"
