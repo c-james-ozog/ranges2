@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-02T17:26:35.134883Z",
+  "builtAt": "2026-12-02T18:13:33.533062Z",
   "commodities": {
     "Copper": {
       "contracts": [
@@ -8,7 +8,7 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-23",
           "dte": 58,
-          "underlyingPrice": 5.6465,
+          "underlyingPrice": 5.6685,
           "atmStrike": 540.0,
           "atmIV": null,
           "atmIVPct": null,
@@ -489,17 +489,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-23",
           "dte": 58,
-          "underlyingPrice": 3667.5,
-          "atmStrike": 3665.0,
-          "atmIV": 0.298827,
-          "atmIVPct": "29.9%",
+          "underlyingPrice": 3679.2,
+          "atmStrike": 3680.0,
+          "atmIV": 0.297747,
+          "atmIVPct": "29.8%",
           "ivSource": "CME (Black-76)",
-          "expectedMovePrice": 436.8763,
+          "expectedMovePrice": 436.6842,
           "expectedMoveFmt": "$437",
-          "expectedMovePct": "11.91%",
+          "expectedMovePct": "11.87%",
           "expectedMoveRange": {
-            "low": 3230.6237,
-            "high": 4104.3763
+            "low": 3242.5158,
+            "high": 4115.8842
           },
           "topOIStrikes": [
             {
@@ -3013,17 +3013,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-23",
           "dte": 58,
-          "underlyingPrice": 44.39,
-          "atmStrike": 44.5,
-          "atmIV": 0.543367,
+          "underlyingPrice": 44.74,
+          "atmStrike": 44.75,
+          "atmIV": 0.542714,
           "atmIVPct": "54.3%",
           "ivSource": "CME (Black-76)",
-          "expectedMovePrice": 9.6149,
-          "expectedMoveFmt": "$9.61",
-          "expectedMovePct": "21.66%",
+          "expectedMovePrice": 9.6791,
+          "expectedMoveFmt": "$9.68",
+          "expectedMovePct": "21.63%",
           "expectedMoveRange": {
-            "low": 34.7751,
-            "high": 54.0049
+            "low": 35.0609,
+            "high": 54.4191
           },
           "topOIStrikes": [
             {
@@ -4521,17 +4521,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-19",
           "dte": 56,
-          "underlyingPrice": 461.5,
-          "atmStrike": 460.0,
-          "atmIV": 0.39649,
-          "atmIVPct": "39.6%",
+          "underlyingPrice": 463.75,
+          "atmStrike": 465.0,
+          "atmIV": 0.393561,
+          "atmIVPct": "39.4%",
           "ivSource": "ETF (CORN)",
-          "expectedMovePrice": 71.6723,
-          "expectedMoveFmt": "71.7\u00a2",
-          "expectedMovePct": "15.53%",
+          "expectedMovePrice": 71.4898,
+          "expectedMoveFmt": "71.5\u00a2",
+          "expectedMovePct": "15.42%",
           "expectedMoveRange": {
-            "low": 389.8277,
-            "high": 533.1723
+            "low": 392.2602,
+            "high": 535.2398
           },
           "topOIStrikes": [
             {
@@ -5096,17 +5096,17 @@
           "month": "Dec27",
           "optionsExpiration": "2027-11-26",
           "dte": 256,
-          "underlyingPrice": 461.5,
+          "underlyingPrice": 463.75,
           "atmStrike": 460.0,
-          "atmIV": 0.268318,
-          "atmIVPct": "26.8%",
+          "atmIV": 0.230476,
+          "atmIVPct": "23.0%",
           "ivSource": "ETF (CORN)",
-          "expectedMovePrice": 103.7037,
-          "expectedMoveFmt": "103.7\u00a2",
-          "expectedMovePct": "22.47%",
+          "expectedMovePrice": 89.5126,
+          "expectedMoveFmt": "89.5\u00a2",
+          "expectedMovePct": "19.30%",
           "expectedMoveRange": {
-            "low": 357.7963,
-            "high": 565.2037
+            "low": 374.2374,
+            "high": 553.2626
           },
           "topOIStrikes": [
             {
@@ -5535,17 +5535,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-19",
           "dte": 56,
-          "underlyingPrice": 633.0,
-          "atmStrike": 635.0,
-          "atmIV": 0.256599,
+          "underlyingPrice": 632.5,
+          "atmStrike": 630.0,
+          "atmIV": 0.256843,
           "atmIVPct": "25.7%",
           "ivSource": "ETF (WEAT)",
-          "expectedMovePrice": 63.6222,
+          "expectedMovePrice": 63.632,
           "expectedMoveFmt": "63.6\u00a2",
-          "expectedMovePct": "10.05%",
+          "expectedMovePct": "10.06%",
           "expectedMoveRange": {
-            "low": 569.3778,
-            "high": 696.6222
+            "low": 568.868,
+            "high": 696.132
           },
           "topOIStrikes": [
             {
@@ -6119,17 +6119,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-19",
           "dte": 56,
-          "underlyingPrice": 1267.5,
+          "underlyingPrice": 1272.75,
           "atmStrike": 1270.0,
           "atmIV": 0.616703,
           "atmIVPct": "61.7%",
           "ivSource": "ETF (SOYB)",
-          "expectedMovePrice": 306.176,
-          "expectedMoveFmt": "306.2\u00a2",
+          "expectedMovePrice": 307.4442,
+          "expectedMoveFmt": "307.4\u00a2",
           "expectedMovePct": "24.16%",
           "expectedMoveRange": {
-            "low": 961.324,
-            "high": 1573.676
+            "low": 965.3058,
+            "high": 1580.1942
           },
           "topOIStrikes": [
             {
@@ -6701,17 +6701,17 @@
           "month": "Nov27",
           "optionsExpiration": "2027-10-22",
           "dte": 231,
-          "underlyingPrice": 1267.5,
+          "underlyingPrice": 1272.75,
           "atmStrike": 1270.0,
           "atmIV": 0.198983,
           "atmIVPct": "19.9%",
           "ivSource": "ETF (SOYB)",
-          "expectedMovePrice": 200.6427,
-          "expectedMoveFmt": "200.6\u00a2",
+          "expectedMovePrice": 201.4738,
+          "expectedMoveFmt": "201.5\u00a2",
           "expectedMovePct": "15.83%",
           "expectedMoveRange": {
-            "low": 1066.8573,
-            "high": 1468.1427
+            "low": 1071.2762,
+            "high": 1474.2238
           },
           "topOIStrikes": [
             {
@@ -7085,17 +7085,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-19",
           "dte": 56,
-          "underlyingPrice": 360.2,
+          "underlyingPrice": 361.8,
           "atmStrike": 360.0,
-          "atmIV": 0.248572,
-          "atmIVPct": "24.9%",
+          "atmIV": 0.247695,
+          "atmIVPct": "24.8%",
           "ivSource": "CME (Black-76)",
-          "expectedMovePrice": 35.0705,
+          "expectedMovePrice": 35.1022,
           "expectedMoveFmt": "$35",
-          "expectedMovePct": "9.74%",
+          "expectedMovePct": "9.70%",
           "expectedMoveRange": {
-            "low": 325.1295,
-            "high": 395.2705
+            "low": 326.6978,
+            "high": 396.9022
           },
           "topOIStrikes": [
             {
@@ -7506,7 +7506,7 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-19",
           "dte": 56,
-          "underlyingPrice": 59.85,
+          "underlyingPrice": 60.16,
           "atmStrike": 5700.0,
           "atmIV": null,
           "atmIVPct": null,
@@ -8078,17 +8078,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-19",
           "dte": 56,
-          "underlyingPrice": 593.75,
+          "underlyingPrice": 593.25,
           "atmStrike": 595.0,
-          "atmIV": 0.256599,
+          "atmIV": 0.256843,
           "atmIVPct": "25.7%",
           "ivSource": "ETF (WEAT)",
-          "expectedMovePrice": 59.6772,
+          "expectedMovePrice": 59.6833,
           "expectedMoveFmt": "59.7\u00a2",
-          "expectedMovePct": "10.05%",
+          "expectedMovePct": "10.06%",
           "expectedMoveRange": {
-            "low": 534.0728,
-            "high": 653.4272
+            "low": 533.5667,
+            "high": 652.9333
           },
           "topOIStrikes": [
             {
@@ -8792,7 +8792,7 @@
           "month": "Jan27",
           "optionsExpiration": "2027-01-28",
           "dte": 40,
-          "underlyingPrice": 327.75,
+          "underlyingPrice": 326.875,
           "atmStrike": 27000.0,
           "atmIV": null,
           "atmIVPct": null,
@@ -10045,7 +10045,7 @@
           "month": "Feb27",
           "optionsExpiration": "2027-02-12",
           "dte": 51,
-          "underlyingPrice": 58.95,
+          "underlyingPrice": 58.85,
           "atmStrike": 5400.0,
           "atmIV": null,
           "atmIVPct": null,
@@ -10545,7 +10545,7 @@
           "month": "Feb27",
           "optionsExpiration": "2027-02-05",
           "dte": 46,
-          "underlyingPrice": 225.325,
+          "underlyingPrice": 224.65,
           "atmStrike": 19400.0,
           "atmIV": null,
           "atmIVPct": null,
