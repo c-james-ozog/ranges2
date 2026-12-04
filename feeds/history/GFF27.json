@@ -2,8 +2,31 @@
   "symbol": "GFF27",
   "commodity": "Feeder Cattle",
   "month": "Jan27",
-  "updatedAt": "2026-12-04T05:31:30.948075-06:00",
+  "updatedAt": "2026-12-04T12:11:52.785553-06:00",
   "rows": [
+    {
+      "date": "2026-12-04",
+      "dailyHigh": "328.15",
+      "dailyLow": "321.5",
+      "dailyRange": "6.65",
+      "fullAchievement": "6.6",
+      "historicVol": "26.1%",
+      "impliedVol": "",
+      "weeklyHigh": "334.35",
+      "weeklyLow": "321.5",
+      "weeklyRange": "12.85",
+      "sectionBreak": false,
+      "dailyTarget": "5.525",
+      "nextDailyTarget": "5.275",
+      "dailyAchievement": "120.4%",
+      "weeklyTarget": "14.05",
+      "nextWeeklyTarget": "12.15",
+      "weeklyAchievement": "91.5%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 0,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|3"
+    },
     {
       "date": "2026-12-03",
       "dailyHigh": "328.425",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "up|2",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-12-02",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-12-01",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-11-30",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-11-27",

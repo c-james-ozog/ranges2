@@ -2,8 +2,31 @@
   "symbol": "KCZ26",
   "commodity": "Coffee",
   "month": "Dec",
-  "updatedAt": "2026-12-04T05:31:30.948075-06:00",
+  "updatedAt": "2026-12-04T12:11:52.785553-06:00",
   "rows": [
+    {
+      "date": "2026-12-04",
+      "dailyHigh": "275",
+      "dailyLow": "274.75",
+      "dailyRange": "0.6",
+      "fullAchievement": "3.35",
+      "historicVol": "15.6%",
+      "impliedVol": "",
+      "weeklyHigh": "283.85",
+      "weeklyLow": "267.25",
+      "weeklyRange": "16.6",
+      "sectionBreak": false,
+      "dailyTarget": "3.95",
+      "nextDailyTarget": "2.7",
+      "dailyAchievement": "15.2%",
+      "weeklyTarget": "16.7",
+      "nextWeeklyTarget": "15.9",
+      "weeklyAchievement": "99.4%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 1,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|5"
+    },
     {
       "date": "2026-12-03",
       "dailyHigh": "277.1",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|4"
+      "weeklyTrend": "down|5"
     },
     {
       "date": "2026-12-02",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|4"
+      "weeklyTrend": "down|5"
     },
     {
       "date": "2026-12-01",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|4"
+      "weeklyTrend": "down|5"
     },
     {
       "date": "2026-11-30",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|4"
+      "weeklyTrend": "down|5"
     },
     {
       "date": "2026-11-27",

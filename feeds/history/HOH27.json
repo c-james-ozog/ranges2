@@ -2,30 +2,30 @@
   "symbol": "HOH27",
   "commodity": "Heating Oil",
   "month": "Mar27",
-  "updatedAt": "2026-12-04T05:31:30.948075-06:00",
+  "updatedAt": "2026-12-04T12:11:52.785553-06:00",
   "rows": [
     {
       "date": "2026-12-04",
       "dailyHigh": "3.5199",
-      "dailyLow": "3.4527",
-      "dailyRange": "0.0724",
-      "fullAchievement": "0.1101",
-      "historicVol": "40.6%",
+      "dailyLow": "3.3794",
+      "dailyRange": "0.1457",
+      "fullAchievement": "0.1346",
+      "historicVol": "50.8%",
       "impliedVol": "",
       "weeklyHigh": "3.7284",
-      "weeklyLow": "3.4527",
-      "weeklyRange": "0.2757",
+      "weeklyLow": "3.3794",
+      "weeklyRange": "0.349",
       "sectionBreak": false,
       "dailyTarget": "0.1162",
-      "nextDailyTarget": "0.0881",
-      "dailyAchievement": "62.3%",
+      "nextDailyTarget": "0.1077",
+      "dailyAchievement": "125.4%",
       "weeklyTarget": "0.32",
-      "nextWeeklyTarget": "0.3076",
-      "weeklyAchievement": "86.2%",
+      "nextWeeklyTarget": "0.332",
+      "weeklyAchievement": "109.1%",
       "impliedVolTrend": "",
-      "underTargetStreak": 1,
+      "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-03",
@@ -48,7 +48,7 @@
       "impliedVolTrend": "down|4",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-02",
@@ -71,7 +71,7 @@
       "impliedVolTrend": "down|3",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-01",
@@ -94,7 +94,7 @@
       "impliedVolTrend": "down|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-11-30",
@@ -117,7 +117,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-11-27",

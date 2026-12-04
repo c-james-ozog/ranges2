@@ -2,8 +2,31 @@
   "symbol": "CCZ26",
   "commodity": "Cocoa",
   "month": "Dec",
-  "updatedAt": "2026-12-04T05:31:30.948075-06:00",
+  "updatedAt": "2026-12-04T12:11:52.785553-06:00",
   "rows": [
+    {
+      "date": "2026-12-04",
+      "dailyHigh": "5308",
+      "dailyLow": "5305",
+      "dailyRange": "62",
+      "fullAchievement": "122",
+      "historicVol": "29.5%",
+      "impliedVol": "",
+      "weeklyHigh": "5385",
+      "weeklyLow": "5074",
+      "weeklyRange": "311",
+      "sectionBreak": false,
+      "dailyTarget": "87",
+      "nextDailyTarget": "98",
+      "dailyAchievement": "71.3%",
+      "weeklyTarget": "433",
+      "nextWeeklyTarget": "341",
+      "weeklyAchievement": "71.8%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 1,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|2"
+    },
     {
       "date": "2026-12-03",
       "dailyHigh": "5246",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-12-02",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-12-01",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-11-30",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-11-27",
