@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-04T18:12:58.407744Z",
+  "builtAt": "2026-12-05T01:47:22.066492Z",
   "commodities": {
     "Copper": {
       "contracts": [
@@ -8,7 +8,7 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-23",
           "dte": 56,
-          "underlyingPrice": 5.652,
+          "underlyingPrice": 5.6765,
           "atmStrike": 540.0,
           "atmIV": null,
           "atmIVPct": null,
@@ -548,24 +548,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 137450,
-          "short": 147771,
-          "net": -10321,
-          "netChangeWow": 8070
+          "long": 135954,
+          "short": 143844,
+          "net": -7890,
+          "netChangeWow": 2431
         },
         "nonCommercial": {
-          "long": 66808,
-          "short": 57201,
-          "net": 9607,
-          "netChangeWow": -8170
+          "long": 63659,
+          "short": 55460,
+          "net": 8199,
+          "netChangeWow": -1408
         },
         "nonReportable": {
-          "long": 14636,
-          "short": 13922,
-          "net": 714,
-          "netChangeWow": 100
+          "long": 13679,
+          "short": 13988,
+          "net": -309,
+          "netChangeWow": -1023
         },
         "dataAvailable": true
       }
@@ -577,17 +577,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-23",
           "dte": 56,
-          "underlyingPrice": 3783.8,
-          "atmStrike": 3785.0,
-          "atmIV": 0.298887,
-          "atmIVPct": "29.9%",
+          "underlyingPrice": 3820.1001,
+          "atmStrike": 3820.0,
+          "atmIV": 0.296941,
+          "atmIVPct": "29.7%",
           "ivSource": "CME (Black-76)",
-          "expectedMovePrice": 442.977,
-          "expectedMoveFmt": "$443",
-          "expectedMovePct": "11.71%",
+          "expectedMovePrice": 444.3158,
+          "expectedMoveFmt": "$444",
+          "expectedMovePct": "11.63%",
           "expectedMoveRange": {
-            "low": 3340.823,
-            "high": 4226.777
+            "low": 3375.7843,
+            "high": 4264.4159
           },
           "topOIStrikes": [
             {
@@ -3113,24 +3113,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 64935,
-          "short": 245735,
-          "net": -180800,
-          "netChangeWow": 12950
+          "long": 50639,
+          "short": 222229,
+          "net": -171590,
+          "netChangeWow": 9210
         },
         "nonCommercial": {
-          "long": 202707,
-          "short": 45358,
-          "net": 157349,
-          "netChangeWow": -8783
+          "long": 205002,
+          "short": 53764,
+          "net": 151238,
+          "netChangeWow": -6111
         },
         "nonReportable": {
-          "long": 43019,
-          "short": 19568,
-          "net": 23451,
-          "netChangeWow": -4167
+          "long": 40457,
+          "short": 20105,
+          "net": 20352,
+          "netChangeWow": -3099
         },
         "dataAvailable": true
       }
@@ -3142,17 +3142,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-23",
           "dte": 56,
-          "underlyingPrice": 46.19,
+          "underlyingPrice": 46.5,
           "atmStrike": 46.25,
-          "atmIV": 0.553443,
-          "atmIVPct": "55.3%",
+          "atmIV": 0.551423,
+          "atmIVPct": "55.1%",
           "ivSource": "CME (Black-76)",
-          "expectedMovePrice": 10.0131,
+          "expectedMovePrice": 10.0435,
           "expectedMoveFmt": "$10",
-          "expectedMovePct": "21.68%",
+          "expectedMovePct": "21.60%",
           "expectedMoveRange": {
-            "low": 36.1769,
-            "high": 56.2031
+            "low": 36.4565,
+            "high": 56.5435
           },
           "topOIStrikes": [
             {
@@ -4643,24 +4643,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 36284,
-          "short": 63710,
-          "net": -27426,
-          "netChangeWow": 3440
+          "long": 31705,
+          "short": 57906,
+          "net": -26201,
+          "netChangeWow": 1225
         },
         "nonCommercial": {
-          "long": 35059,
-          "short": 19220,
-          "net": 15839,
-          "netChangeWow": -2452
+          "long": 35221,
+          "short": 20694,
+          "net": 14527,
+          "netChangeWow": -1312
         },
         "nonReportable": {
-          "long": 24383,
-          "short": 12796,
-          "net": 11587,
-          "netChangeWow": -988
+          "long": 22806,
+          "short": 11132,
+          "net": 11674,
+          "netChangeWow": 87
         },
         "dataAvailable": true
       }
@@ -4674,15 +4674,15 @@
           "dte": 54,
           "underlyingPrice": 460.0,
           "atmStrike": 460.0,
-          "atmIV": 0.287361,
-          "atmIVPct": "28.7%",
+          "atmIV": 0.811525,
+          "atmIVPct": "81.2%",
           "ivSource": "ETF (CORN)",
-          "expectedMovePrice": 50.8433,
-          "expectedMoveFmt": "50.8\u00a2",
-          "expectedMovePct": "11.05%",
+          "expectedMovePrice": 143.5853,
+          "expectedMoveFmt": "143.6\u00a2",
+          "expectedMovePct": "31.21%",
           "expectedMoveRange": {
-            "low": 409.1567,
-            "high": 510.8433
+            "low": 316.4147,
+            "high": 603.5853
           },
           "topOIStrikes": [
             {
@@ -5249,15 +5249,15 @@
           "dte": 254,
           "underlyingPrice": 460.0,
           "atmStrike": 460.0,
-          "atmIV": 0.238533,
-          "atmIVPct": "23.9%",
+          "atmIV": 0.483892,
+          "atmIVPct": "48.4%",
           "ivSource": "ETF (CORN)",
-          "expectedMovePrice": 91.5326,
-          "expectedMoveFmt": "91.5\u00a2",
-          "expectedMovePct": "19.90%",
+          "expectedMovePrice": 185.685,
+          "expectedMoveFmt": "185.7\u00a2",
+          "expectedMovePct": "40.37%",
           "expectedMoveRange": {
-            "low": 368.4674,
-            "high": 551.5326
+            "low": 274.315,
+            "high": 645.685
           },
           "topOIStrikes": [
             {
@@ -5703,24 +5703,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 810754,
-          "short": 840088,
-          "net": -29334,
-          "netChangeWow": 68091
+          "long": 784875,
+          "short": 826746,
+          "net": -41871,
+          "netChangeWow": -12537
         },
         "nonCommercial": {
-          "long": 373174,
-          "short": 367883,
-          "net": 5291,
-          "netChangeWow": -74499
+          "long": 392984,
+          "short": 371003,
+          "net": 21981,
+          "netChangeWow": 16690
         },
         "nonReportable": {
-          "long": 183824,
-          "short": 159781,
-          "net": 24043,
-          "netChangeWow": 6408
+          "long": 176413,
+          "short": 156523,
+          "net": 19890,
+          "netChangeWow": -4153
         },
         "dataAvailable": true
       }
@@ -5732,17 +5732,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-19",
           "dte": 54,
-          "underlyingPrice": 626.0,
+          "underlyingPrice": 625.25,
           "atmStrike": 625.0,
-          "atmIV": 0.248543,
-          "atmIVPct": "24.9%",
+          "atmIV": 2.585944,
+          "atmIVPct": "258.6%",
           "ivSource": "ETF (WEAT)",
-          "expectedMovePrice": 59.845,
-          "expectedMoveFmt": "59.8\u00a2",
-          "expectedMovePct": "9.56%",
+          "expectedMovePrice": 621.9037,
+          "expectedMoveFmt": "621.9\u00a2",
+          "expectedMovePct": "99.46%",
           "expectedMoveRange": {
-            "low": 566.155,
-            "high": 685.845
+            "low": 3.3463,
+            "high": 1247.1537
           },
           "topOIStrikes": [
             {
@@ -6323,24 +6323,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 138424,
-          "short": 102896,
-          "net": 35528,
-          "netChangeWow": 9087
+          "long": 137981,
+          "short": 101072,
+          "net": 36909,
+          "netChangeWow": 1381
         },
         "nonCommercial": {
-          "long": 62629,
-          "short": 93343,
-          "net": -30714,
-          "netChangeWow": -9729
+          "long": 60701,
+          "short": 93657,
+          "net": -32956,
+          "netChangeWow": -2242
         },
         "nonReportable": {
-          "long": 15632,
-          "short": 20446,
-          "net": -4814,
-          "netChangeWow": 642
+          "long": 15821,
+          "short": 19774,
+          "net": -3953,
+          "netChangeWow": 861
         },
         "dataAvailable": true
       }
@@ -6352,17 +6352,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-19",
           "dte": 54,
-          "underlyingPrice": 1253.5,
-          "atmStrike": 1250.0,
-          "atmIV": 0.823732,
+          "underlyingPrice": 1258.0,
+          "atmStrike": 1260.0,
+          "atmIV": 0.824221,
           "atmIVPct": "82.4%",
           "ivSource": "ETF (SOYB)",
-          "expectedMovePrice": 397.1552,
-          "expectedMoveFmt": "397.2\u00a2",
-          "expectedMovePct": "31.68%",
+          "expectedMovePrice": 398.8175,
+          "expectedMoveFmt": "398.8\u00a2",
+          "expectedMovePct": "31.70%",
           "expectedMoveRange": {
-            "low": 856.3448,
-            "high": 1650.6552
+            "low": 859.1825,
+            "high": 1656.8175
           },
           "topOIStrikes": [
             {
@@ -6962,17 +6962,17 @@
           "month": "Nov27",
           "optionsExpiration": "2027-10-22",
           "dte": 229,
-          "underlyingPrice": 1253.5,
-          "atmStrike": 1250.0,
-          "atmIV": 0.263191,
-          "atmIVPct": "26.3%",
+          "underlyingPrice": 1258.0,
+          "atmStrike": 1260.0,
+          "atmIV": 0.317146,
+          "atmIVPct": "31.7%",
           "ivSource": "ETF (SOYB)",
-          "expectedMovePrice": 261.3159,
-          "expectedMoveFmt": "261.3\u00a2",
-          "expectedMovePct": "20.85%",
+          "expectedMovePrice": 316.0171,
+          "expectedMoveFmt": "316.0\u00a2",
+          "expectedMovePct": "25.12%",
           "expectedMoveRange": {
-            "low": 992.1841,
-            "high": 1514.8159
+            "low": 941.9829,
+            "high": 1574.0171
           },
           "topOIStrikes": [
             {
@@ -7353,24 +7353,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 495048,
-          "short": 631014,
-          "net": -135966,
-          "netChangeWow": -9819
+          "long": 485584,
+          "short": 634765,
+          "net": -149181,
+          "netChangeWow": -13215
         },
         "nonCommercial": {
-          "long": 225014,
-          "short": 69312,
-          "net": 155702,
-          "netChangeWow": 9886
+          "long": 232645,
+          "short": 64653,
+          "net": 167992,
+          "netChangeWow": 12290
         },
         "nonReportable": {
-          "long": 44163,
-          "short": 63899,
-          "net": -19736,
-          "netChangeWow": -67
+          "long": 46765,
+          "short": 65576,
+          "net": -18811,
+          "netChangeWow": 925
         },
         "dataAvailable": true
       }
@@ -7382,17 +7382,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-19",
           "dte": 54,
-          "underlyingPrice": 349.1,
+          "underlyingPrice": 349.8,
           "atmStrike": 350.0,
-          "atmIV": 0.241346,
+          "atmIV": 0.241192,
           "atmIVPct": "24.1%",
           "ivSource": "CME (Black-76)",
-          "expectedMovePrice": 32.407,
+          "expectedMovePrice": 32.4513,
           "expectedMoveFmt": "$32",
           "expectedMovePct": "9.28%",
           "expectedMoveRange": {
-            "low": 316.693,
-            "high": 381.507
+            "low": 317.3487,
+            "high": 382.2513
           },
           "topOIStrikes": [
             {
@@ -7784,24 +7784,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 213462,
-          "short": 376904,
-          "net": -163442,
-          "netChangeWow": -25889
+          "long": 199472,
+          "short": 389155,
+          "net": -189683,
+          "netChangeWow": -26241
         },
         "nonCommercial": {
-          "long": 182940,
-          "short": 37713,
-          "net": 145227,
-          "netChangeWow": 27427
+          "long": 201258,
+          "short": 30986,
+          "net": 170272,
+          "netChangeWow": 25045
         },
         "nonReportable": {
-          "long": 50898,
-          "short": 32683,
-          "net": 18215,
-          "netChangeWow": -1538
+          "long": 49695,
+          "short": 30284,
+          "net": 19411,
+          "netChangeWow": 1196
         },
         "dataAvailable": true
       }
@@ -7813,7 +7813,7 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-19",
           "dte": 54,
-          "underlyingPrice": 58.83,
+          "underlyingPrice": 59.27,
           "atmStrike": 5700.0,
           "atmIV": null,
           "atmIVPct": null,
@@ -8384,24 +8384,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 277501,
-          "short": 291349,
-          "net": -13848,
-          "netChangeWow": 13286
+          "long": 282223,
+          "short": 299173,
+          "net": -16950,
+          "netChangeWow": -3102
         },
         "nonCommercial": {
-          "long": 114708,
-          "short": 101241,
-          "net": 13467,
-          "netChangeWow": -13633
+          "long": 120007,
+          "short": 99926,
+          "net": 20081,
+          "netChangeWow": 6614
         },
         "nonReportable": {
-          "long": 30634,
-          "short": 30253,
-          "net": 381,
-          "netChangeWow": 347
+          "long": 28334,
+          "short": 31465,
+          "net": -3131,
+          "netChangeWow": -3512
         },
         "dataAvailable": true
       }
@@ -8413,17 +8413,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-19",
           "dte": 54,
-          "underlyingPrice": 583.75,
+          "underlyingPrice": 583.0,
           "atmStrike": 585.0,
-          "atmIV": 0.248543,
-          "atmIVPct": "24.9%",
+          "atmIV": 2.585944,
+          "atmIVPct": "258.6%",
           "ivSource": "ETF (WEAT)",
-          "expectedMovePrice": 55.8059,
-          "expectedMoveFmt": "55.8\u00a2",
-          "expectedMovePct": "9.56%",
+          "expectedMovePrice": 579.8798,
+          "expectedMoveFmt": "579.9\u00a2",
+          "expectedMovePct": "99.46%",
           "expectedMoveRange": {
-            "low": 527.9441,
-            "high": 639.5559
+            "low": 3.1202,
+            "high": 1162.8798
           },
           "topOIStrikes": [
             {
@@ -9098,24 +9098,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 183949,
-          "short": 120860,
-          "net": 63089,
-          "netChangeWow": 3763
+          "long": 180150,
+          "short": 122364,
+          "net": 57786,
+          "netChangeWow": -5303
         },
         "nonCommercial": {
-          "long": 128275,
-          "short": 192894,
-          "net": -64619,
-          "netChangeWow": -5079
+          "long": 133438,
+          "short": 191822,
+          "net": -58384,
+          "netChangeWow": 6235
         },
         "nonReportable": {
-          "long": 35334,
-          "short": 33804,
-          "net": 1530,
-          "netChangeWow": 1316
+          "long": 33910,
+          "short": 33312,
+          "net": 598,
+          "netChangeWow": -932
         },
         "dataAvailable": true
       }
@@ -9127,7 +9127,7 @@
           "month": "Jan27",
           "optionsExpiration": "2027-01-28",
           "dte": 38,
-          "underlyingPrice": 323.85,
+          "underlyingPrice": 324.025,
           "atmStrike": 27000.0,
           "atmIV": null,
           "atmIVPct": null,
@@ -10412,24 +10412,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 13590,
-          "short": 10178,
-          "net": 3412,
-          "netChangeWow": -1843
+          "long": 14031,
+          "short": 10415,
+          "net": 3616,
+          "netChangeWow": 204
         },
         "nonCommercial": {
-          "long": 19914,
-          "short": 21622,
-          "net": -1708,
-          "netChangeWow": 1196
+          "long": 19420,
+          "short": 21676,
+          "net": -2256,
+          "netChangeWow": -548
         },
         "nonReportable": {
-          "long": 9051,
-          "short": 10755,
-          "net": -1704,
-          "netChangeWow": 647
+          "long": 9154,
+          "short": 10514,
+          "net": -1360,
+          "netChangeWow": 344
         },
         "dataAvailable": true
       }
@@ -10441,7 +10441,7 @@
           "month": "Feb27",
           "optionsExpiration": "2027-02-12",
           "dte": 49,
-          "underlyingPrice": 59.525,
+          "underlyingPrice": 59.775,
           "atmStrike": 5000.0,
           "atmIV": null,
           "atmIVPct": null,
@@ -10930,24 +10930,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 126238,
-          "short": 39297,
-          "net": 86941,
-          "netChangeWow": 4080
+          "long": 126600,
+          "short": 44014,
+          "net": 82586,
+          "netChangeWow": -4355
         },
         "nonCommercial": {
-          "long": 99029,
-          "short": 186365,
-          "net": -87336,
-          "netChangeWow": -4460
+          "long": 95550,
+          "short": 179312,
+          "net": -83762,
+          "netChangeWow": 3574
         },
         "nonReportable": {
-          "long": 21143,
-          "short": 20748,
-          "net": 395,
-          "netChangeWow": 380
+          "long": 21166,
+          "short": 19990,
+          "net": 1176,
+          "netChangeWow": 781
         },
         "dataAvailable": true
       }
@@ -10959,7 +10959,7 @@
           "month": "Feb27",
           "optionsExpiration": "2027-02-05",
           "dte": 44,
-          "underlyingPrice": 221.225,
+          "underlyingPrice": 221.45,
           "atmStrike": 19400.0,
           "atmIV": null,
           "atmIVPct": null,
@@ -11758,24 +11758,24 @@
         }
       ],
       "cot": {
-        "reportDate": "2026-11-24",
+        "reportDate": "2026-12-01",
         "commercial": {
-          "long": 117123,
-          "short": 139098,
-          "net": -21975,
-          "netChangeWow": -4800
+          "long": 119827,
+          "short": 139368,
+          "net": -19541,
+          "netChangeWow": 2434
         },
         "nonCommercial": {
-          "long": 88351,
-          "short": 57803,
-          "net": 30548,
-          "netChangeWow": 4147
+          "long": 85810,
+          "short": 57525,
+          "net": 28285,
+          "netChangeWow": -2263
         },
         "nonReportable": {
-          "long": 25041,
-          "short": 33614,
-          "net": -8573,
-          "netChangeWow": 653
+          "long": 25932,
+          "short": 34676,
+          "net": -8744,
+          "netChangeWow": -171
         },
         "dataAvailable": true
       }
