@@ -2,7 +2,7 @@
   "symbol": "CLH27",
   "commodity": "Crude Oil WTI",
   "month": "Mar27",
-  "updatedAt": "2026-12-09T07:33:35.274978-06:00",
+  "updatedAt": "2026-12-09T07:43:08.305030-06:00",
   "rows": [
     {
       "date": "2026-12-09",
@@ -34,7 +34,7 @@
       "dailyRange": "1.65",
       "fullAchievement": "2.49",
       "historicVol": "39.6%",
-      "impliedVol": "36.7%",
+      "impliedVol": "35.7%",
       "weeklyHigh": "82.42",
       "weeklyLow": "79",
       "weeklyRange": "3.42",
@@ -45,7 +45,7 @@
       "weeklyTarget": "6",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "57.0%",
-      "impliedVolTrend": "up|1",
+      "impliedVolTrend": "down|2",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|4"
