@@ -2,7 +2,7 @@
   "symbol": "NQZ26",
   "commodity": "Nasdaq 100 E-Mini",
   "month": "Dec",
-  "updatedAt": "2026-12-09T06:06:04.755800-06:00",
+  "updatedAt": "2026-12-09T07:33:35.274978-06:00",
   "rows": [
     {
       "date": "2026-12-09",
@@ -10,7 +10,7 @@
       "dailyLow": "26385.75",
       "dailyRange": "327.25",
       "fullAchievement": "494.5",
-      "historicVol": "23.9%",
+      "historicVol": "23.8%",
       "impliedVol": "",
       "weeklyHigh": "27120",
       "weeklyLow": "26373.5",
@@ -34,7 +34,7 @@
       "dailyRange": "409.75",
       "fullAchievement": "691.5",
       "historicVol": "33.1%",
-      "impliedVol": "",
+      "impliedVol": "30.0%",
       "weeklyHigh": "27120",
       "weeklyLow": "26373.5",
       "weeklyRange": "746.5",
@@ -45,7 +45,7 @@
       "weeklyTarget": "2146.75",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "34.8%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|1",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|2"

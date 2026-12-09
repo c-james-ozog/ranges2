@@ -2,7 +2,7 @@
   "symbol": "RB=F",
   "commodity": "Unleaded Gasoline",
   "month": "Cont.",
-  "updatedAt": "2026-12-09T06:06:04.755800-06:00",
+  "updatedAt": "2026-12-09T07:33:35.274978-06:00",
   "rows": [
     {
       "date": "2026-12-09",
@@ -10,7 +10,7 @@
       "dailyLow": "2.4805",
       "dailyRange": "0.0268",
       "fullAchievement": "0.0602",
-      "historicVol": "31.0%",
+      "historicVol": "30.9%",
       "impliedVol": "",
       "weeklyHigh": "2.5084",
       "weeklyLow": "2.4193",
@@ -34,7 +34,7 @@
       "dailyRange": "0.0731",
       "fullAchievement": "0.0805",
       "historicVol": "41.4%",
-      "impliedVol": "",
+      "impliedVol": "33.6%",
       "weeklyHigh": "2.5084",
       "weeklyLow": "2.4193",
       "weeklyRange": "0.0891",
@@ -45,7 +45,7 @@
       "weeklyTarget": "0.1804",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "49.4%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|4"
