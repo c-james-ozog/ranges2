@@ -2,7 +2,7 @@
   "symbol": "SBH27",
   "commodity": "Sugar",
   "month": "Mar27",
-  "updatedAt": "2026-12-09T19:58:53.497776-06:00",
+  "updatedAt": "2026-12-09T21:33:34.675513-06:00",
   "rows": [
     {
       "date": "2026-12-09",
@@ -11,7 +11,7 @@
       "dailyRange": "0.37",
       "fullAchievement": "0.45",
       "historicVol": "32.3%",
-      "impliedVol": "27.3%",
+      "impliedVol": "26.9%",
       "weeklyHigh": "18.2",
       "weeklyLow": "17.42",
       "weeklyRange": "0.78",
@@ -22,7 +22,7 @@
       "weeklyTarget": "1.66",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "47.0%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|3",
       "underTargetStreak": 2,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|1"
