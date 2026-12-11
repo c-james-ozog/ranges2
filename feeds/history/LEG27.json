@@ -2,8 +2,31 @@
   "symbol": "LEG27",
   "commodity": "Live Cattle",
   "month": "Feb27",
-  "updatedAt": "2026-12-11T06:01:05.295640-06:00",
+  "updatedAt": "2026-12-11T09:54:05.583990-06:00",
   "rows": [
+    {
+      "date": "2026-12-11",
+      "dailyHigh": "222.3",
+      "dailyLow": "219.45",
+      "dailyRange": "2.85",
+      "fullAchievement": "2.825",
+      "historicVol": "16.3%",
+      "impliedVol": "",
+      "weeklyHigh": "223.7",
+      "weeklyLow": "218.275",
+      "weeklyRange": "5.425",
+      "sectionBreak": false,
+      "dailyTarget": "2.8",
+      "nextDailyTarget": "2.25",
+      "dailyAchievement": "101.8%",
+      "weeklyTarget": "6.35",
+      "nextWeeklyTarget": "6",
+      "weeklyAchievement": "85.4%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 0,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|1"
+    },
     {
       "date": "2026-12-10",
       "dailyHigh": "221.575",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-09",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-08",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-07",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-04",

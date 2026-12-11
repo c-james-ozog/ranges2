@@ -2,8 +2,31 @@
   "symbol": "SIZ26",
   "commodity": "Silver",
   "month": "Dec",
-  "updatedAt": "2026-12-11T06:01:05.295640-06:00",
+  "updatedAt": "2026-12-11T09:54:05.583990-06:00",
   "rows": [
+    {
+      "date": "2026-12-11",
+      "dailyHigh": "43.06",
+      "dailyLow": "42.245",
+      "dailyRange": "1.66",
+      "fullAchievement": "1.585",
+      "historicVol": "47.3%",
+      "impliedVol": "",
+      "weeklyHigh": "46.055",
+      "weeklyLow": "42.245",
+      "weeklyRange": "3.81",
+      "sectionBreak": false,
+      "dailyTarget": "0.95",
+      "nextDailyTarget": "1.27",
+      "dailyAchievement": "174.7%",
+      "weeklyTarget": "6.42",
+      "nextWeeklyTarget": "4.855",
+      "weeklyAchievement": "59.3%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 0,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|2"
+    },
     {
       "date": "2026-12-10",
       "dailyHigh": "45.15",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-12-09",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 3,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-12-08",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 2,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-12-07",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-12-04",

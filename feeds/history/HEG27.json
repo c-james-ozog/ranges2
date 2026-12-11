@@ -2,8 +2,31 @@
   "symbol": "HEG27",
   "commodity": "Lean Hogs",
   "month": "Feb27",
-  "updatedAt": "2026-12-11T06:01:05.295640-06:00",
+  "updatedAt": "2026-12-11T09:54:05.583990-06:00",
   "rows": [
+    {
+      "date": "2026-12-11",
+      "dailyHigh": "61.175",
+      "dailyLow": "59.925",
+      "dailyRange": "1.525",
+      "fullAchievement": "1.95",
+      "historicVol": "41.2%",
+      "impliedVol": "",
+      "weeklyHigh": "61.3",
+      "weeklyLow": "58.175",
+      "weeklyRange": "3.125",
+      "sectionBreak": false,
+      "dailyTarget": "1.675",
+      "nextDailyTarget": "1.55",
+      "dailyAchievement": "91.0%",
+      "weeklyTarget": "4.35",
+      "nextWeeklyTarget": "3.6",
+      "weeklyAchievement": "71.8%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 2,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|1"
+    },
     {
       "date": "2026-12-10",
       "dailyHigh": "60.65",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "down|2",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-09",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-08",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-07",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 3,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-04",

@@ -2,30 +2,30 @@
   "symbol": "RB=F",
   "commodity": "Unleaded Gasoline",
   "month": "Cont.",
-  "updatedAt": "2026-12-11T06:01:05.295640-06:00",
+  "updatedAt": "2026-12-11T09:54:05.583990-06:00",
   "rows": [
     {
       "date": "2026-12-11",
       "dailyHigh": "2.4641",
-      "dailyLow": "2.3809",
-      "dailyRange": "0.0976",
-      "fullAchievement": "0.0659",
-      "historicVol": "35.3%",
+      "dailyLow": "2.3423",
+      "dailyRange": "0.1362",
+      "fullAchievement": "0.0788",
+      "historicVol": "42.6%",
       "impliedVol": "",
       "weeklyHigh": "2.5262",
-      "weeklyLow": "2.3809",
-      "weeklyRange": "0.1453",
+      "weeklyLow": "2.3423",
+      "weeklyRange": "0.1839",
       "sectionBreak": false,
       "dailyTarget": "0.0462",
-      "nextDailyTarget": "0.0527",
-      "dailyAchievement": "211.3%",
+      "nextDailyTarget": "0.063",
+      "dailyAchievement": "294.8%",
       "weeklyTarget": "0.1804",
-      "nextWeeklyTarget": "0.1566",
-      "weeklyAchievement": "80.5%",
+      "nextWeeklyTarget": "0.1694",
+      "weeklyAchievement": "101.9%",
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|5"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-10",
@@ -48,7 +48,7 @@
       "impliedVolTrend": "down|3",
       "underTargetStreak": 2,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|5"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-09",
@@ -71,7 +71,7 @@
       "impliedVolTrend": "down|2",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|5"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-08",
@@ -94,7 +94,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|5"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-07",
@@ -117,7 +117,7 @@
       "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|5"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-04",
