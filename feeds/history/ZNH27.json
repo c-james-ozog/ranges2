@@ -2,7 +2,7 @@
   "symbol": "ZNH27",
   "commodity": "10-Year T-Note",
   "month": "Mar27",
-  "updatedAt": "2026-12-12T09:09:19.662072-06:00",
+  "updatedAt": "2026-12-13T19:00:23.425698-06:00",
   "rows": [
     {
       "date": "2026-12-11",
@@ -11,7 +11,7 @@
       "dailyRange": "0.53125",
       "fullAchievement": "0.609375",
       "historicVol": "7.3%",
-      "impliedVol": "",
+      "impliedVol": "5.7%",
       "weeklyHigh": "106.984375",
       "weeklyLow": "105.765625",
       "weeklyRange": "1.21875",
@@ -22,7 +22,7 @@
       "weeklyTarget": "1.4375",
       "nextWeeklyTarget": "1.265625",
       "weeklyAchievement": "84.8%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|3"
