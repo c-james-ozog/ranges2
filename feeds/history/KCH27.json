@@ -2,7 +2,7 @@
   "symbol": "KCH27",
   "commodity": "Coffee",
   "month": "Mar27",
-  "updatedAt": "2026-12-15T13:53:27.067662-06:00",
+  "updatedAt": "2026-12-15T21:01:56.203068-06:00",
   "rows": [
     {
       "date": "2026-12-15",
@@ -11,7 +11,7 @@
       "dailyRange": "6.2",
       "fullAchievement": "8.2",
       "historicVol": "38.8%",
-      "impliedVol": "",
+      "impliedVol": "34.8%",
       "weeklyHigh": "276.85",
       "weeklyLow": "269.2",
       "weeklyRange": "7.65",
@@ -22,7 +22,7 @@
       "weeklyTarget": "18.75",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "40.8%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|1",
       "underTargetStreak": 2,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|2"
