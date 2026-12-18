@@ -2,7 +2,7 @@
   "symbol": "ZCH27",
   "commodity": "Corn",
   "month": "Mar27",
-  "updatedAt": "2026-12-17T20:17:56.040227-06:00",
+  "updatedAt": "2026-12-17T22:04:15.975452-06:00",
   "rows": [
     {
       "date": "2026-12-17",
@@ -10,8 +10,8 @@
       "dailyLow": "440.75",
       "dailyRange": "2.5",
       "fullAchievement": "5.5",
-      "historicVol": "16.1%",
-      "impliedVol": "",
+      "historicVol": "16.2%",
+      "impliedVol": "17.9%",
       "weeklyHigh": "447",
       "weeklyLow": "435",
       "weeklyRange": "12",
@@ -34,7 +34,7 @@
       "dailyRange": "7.25",
       "fullAchievement": "6.75",
       "historicVol": "19.8%",
-      "impliedVol": "",
+      "impliedVol": "17.9%",
       "weeklyHigh": "447",
       "weeklyLow": "435",
       "weeklyRange": "12",
@@ -45,7 +45,7 @@
       "weeklyTarget": "17.75",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "67.6%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "up|1"
