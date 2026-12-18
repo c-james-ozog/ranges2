@@ -2,8 +2,31 @@
   "symbol": "ZWH27",
   "commodity": "Wheat",
   "month": "Mar27",
-  "updatedAt": "2026-12-17T23:59:11.459948-06:00",
+  "updatedAt": "2026-12-18T09:52:16.781857-06:00",
   "rows": [
+    {
+      "date": "2026-12-18",
+      "dailyHigh": "555",
+      "dailyLow": "547.25",
+      "dailyRange": "7.75",
+      "fullAchievement": "12.5",
+      "historicVol": "29.3%",
+      "impliedVol": "",
+      "weeklyHigh": "563.75",
+      "weeklyLow": "540.75",
+      "weeklyRange": "23",
+      "sectionBreak": false,
+      "dailyTarget": "11.5",
+      "nextDailyTarget": "10",
+      "dailyAchievement": "67.4%",
+      "weeklyTarget": "27",
+      "nextWeeklyTarget": "26.5",
+      "weeklyAchievement": "85.2%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 1,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|1"
+    },
     {
       "date": "2026-12-17",
       "dailyHigh": "553",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-16",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "up|3",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-15",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-14",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-11",

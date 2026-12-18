@@ -2,8 +2,31 @@
   "symbol": "DXH27",
   "commodity": "US Dollar",
   "month": "Mar27",
-  "updatedAt": "2026-12-17T23:59:11.459948-06:00",
+  "updatedAt": "2026-12-18T09:52:16.781857-06:00",
   "rows": [
+    {
+      "date": "2026-12-18",
+      "dailyHigh": "106.11",
+      "dailyLow": "105.5",
+      "dailyRange": "0.61",
+      "fullAchievement": "0.72",
+      "historicVol": "8.7%",
+      "impliedVol": "",
+      "weeklyHigh": "106.325",
+      "weeklyLow": "105.12",
+      "weeklyRange": "1.205",
+      "sectionBreak": false,
+      "dailyTarget": "0.53",
+      "nextDailyTarget": "0.575",
+      "dailyAchievement": "115.1%",
+      "weeklyTarget": "1.17",
+      "nextWeeklyTarget": "1.26",
+      "weeklyAchievement": "103.0%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 0,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "up|3"
+    },
     {
       "date": "2026-12-17",
       "dailyHigh": "106.235",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|3"
     },
     {
       "date": "2026-12-16",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|3"
     },
     {
       "date": "2026-12-15",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 2,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|3"
     },
     {
       "date": "2026-12-14",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|3"
     },
     {
       "date": "2026-12-11",

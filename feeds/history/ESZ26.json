@@ -2,8 +2,31 @@
   "symbol": "ESZ26",
   "commodity": "S&P 500 E-Mini",
   "month": "Dec",
-  "updatedAt": "2026-12-17T23:59:11.459948-06:00",
+  "updatedAt": "2026-12-18T09:52:16.781857-06:00",
   "rows": [
+    {
+      "date": "2026-12-18",
+      "dailyHigh": "7210.75",
+      "dailyLow": "7155",
+      "dailyRange": "55.75",
+      "fullAchievement": "144.75",
+      "historicVol": "25.7%",
+      "impliedVol": "",
+      "weeklyHigh": "7211.5",
+      "weeklyLow": "6862.25",
+      "weeklyRange": "349.25",
+      "sectionBreak": false,
+      "dailyTarget": "145.5",
+      "nextDailyTarget": "115.75",
+      "dailyAchievement": "38.3%",
+      "weeklyTarget": "302.75",
+      "nextWeeklyTarget": "283.25",
+      "weeklyAchievement": "115.4%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 1,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "up|1"
+    },
     {
       "date": "2026-12-17",
       "dailyHigh": "7211.5",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "down|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|3"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-16",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|3"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-15",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|3"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-14",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|3"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-11",

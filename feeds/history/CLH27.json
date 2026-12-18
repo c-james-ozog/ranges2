@@ -2,8 +2,31 @@
   "symbol": "CLH27",
   "commodity": "Crude Oil WTI",
   "month": "Mar27",
-  "updatedAt": "2026-12-17T23:59:11.459948-06:00",
+  "updatedAt": "2026-12-18T09:52:16.781857-06:00",
   "rows": [
+    {
+      "date": "2026-12-18",
+      "dailyHigh": "80.72",
+      "dailyLow": "79.15",
+      "dailyRange": "1.57",
+      "fullAchievement": "2.56",
+      "historicVol": "40.6%",
+      "impliedVol": "",
+      "weeklyHigh": "80.72",
+      "weeklyLow": "74.66",
+      "weeklyRange": "6.06",
+      "sectionBreak": false,
+      "dailyTarget": "2.18",
+      "nextDailyTarget": "2.05",
+      "dailyAchievement": "72.0%",
+      "weeklyTarget": "6.6",
+      "nextWeeklyTarget": "6.62",
+      "weeklyAchievement": "91.8%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 1,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|1"
+    },
     {
       "date": "2026-12-17",
       "dailyHigh": "80.53",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-16",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-15",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 2,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-14",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-11",

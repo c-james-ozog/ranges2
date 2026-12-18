@@ -2,8 +2,31 @@
   "symbol": "SIH27",
   "commodity": "Silver",
   "month": "Mar27",
-  "updatedAt": "2026-12-17T23:59:11.459948-06:00",
+  "updatedAt": "2026-12-18T09:52:16.781857-06:00",
   "rows": [
+    {
+      "date": "2026-12-18",
+      "dailyHigh": "43.655",
+      "dailyLow": "42.325",
+      "dailyRange": "1.395",
+      "fullAchievement": "1.82",
+      "historicVol": "54.8%",
+      "impliedVol": "",
+      "weeklyHigh": "44.335",
+      "weeklyLow": "41.54",
+      "weeklyRange": "2.795",
+      "sectionBreak": false,
+      "dailyTarget": "1.54",
+      "nextDailyTarget": "1.455",
+      "dailyAchievement": "90.6%",
+      "weeklyTarget": "5.32",
+      "nextWeeklyTarget": "4.105",
+      "weeklyAchievement": "52.5%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 1,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|3"
+    },
     {
       "date": "2026-12-17",
       "dailyHigh": "44.035",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-12-16",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-12-15",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-12-14",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|2"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-12-11",

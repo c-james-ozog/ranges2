@@ -2,8 +2,31 @@
   "symbol": "KEH27",
   "commodity": "Hard Red Wheat",
   "month": "Mar27",
-  "updatedAt": "2026-12-17T23:59:11.459948-06:00",
+  "updatedAt": "2026-12-18T09:52:16.781857-06:00",
   "rows": [
+    {
+      "date": "2026-12-18",
+      "dailyHigh": "599.75",
+      "dailyLow": "592.25",
+      "dailyRange": "7.5",
+      "fullAchievement": "13",
+      "historicVol": "28.1%",
+      "impliedVol": "",
+      "weeklyHigh": "611.5",
+      "weeklyLow": "584.75",
+      "weeklyRange": "26.75",
+      "sectionBreak": false,
+      "dailyTarget": "12.25",
+      "nextDailyTarget": "10.5",
+      "dailyAchievement": "61.2%",
+      "weeklyTarget": "29",
+      "nextWeeklyTarget": "28",
+      "weeklyAchievement": "92.2%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 1,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|1"
+    },
     {
       "date": "2026-12-17",
       "dailyHigh": "599",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "up|4",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-16",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "up|3",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-15",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-14",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|1"
     },
     {
       "date": "2026-12-11",

@@ -2,8 +2,31 @@
   "symbol": "HOH27",
   "commodity": "Heating Oil",
   "month": "Mar27",
-  "updatedAt": "2026-12-17T23:59:11.459948-06:00",
+  "updatedAt": "2026-12-18T09:52:16.781857-06:00",
   "rows": [
+    {
+      "date": "2026-12-18",
+      "dailyHigh": "3.338",
+      "dailyLow": "3.2811",
+      "dailyRange": "0.0569",
+      "fullAchievement": "0.1197",
+      "historicVol": "46.1%",
+      "impliedVol": "",
+      "weeklyHigh": "3.338",
+      "weeklyLow": "3.0551",
+      "weeklyRange": "0.2829",
+      "sectionBreak": false,
+      "dailyTarget": "0.1009",
+      "nextDailyTarget": "0.0958",
+      "dailyAchievement": "56.4%",
+      "weeklyTarget": "0.3041",
+      "nextWeeklyTarget": "0.3085",
+      "weeklyAchievement": "93.0%",
+      "impliedVolTrend": "",
+      "underTargetStreak": 1,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "down|2"
+    },
     {
       "date": "2026-12-17",
       "dailyHigh": "3.3325",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "up|3",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-12-16",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-12-15",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-12-14",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "down|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|1"
+      "weeklyTrend": "down|2"
     },
     {
       "date": "2026-12-11",
