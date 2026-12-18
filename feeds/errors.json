@@ -48,6 +48,10 @@
     "error": "Failed to fetch HGH26.CMX after 3 attempts: HTTP Error 404: Not Found"
   },
   {
+    "symbol": "ZCZ26",
+    "error": "Failed to fetch ZCZ26.CBT after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
     "symbol": "ZCU26",
     "error": "Failed to fetch ZCU26.CBT after 3 attempts: HTTP Error 404: Not Found"
   },
@@ -64,8 +68,16 @@
     "error": "Failed to fetch CTZ26.NYB after 3 attempts: HTTP Error 404: Not Found"
   },
   {
+    "symbol": "CTN26",
+    "error": "Failed to fetch CTN26.NYB after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
     "symbol": "CTK26",
     "error": "Failed to fetch CTK26.NYB after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
+    "symbol": "CLZ26",
+    "error": "Failed to fetch CLZ26.NYM after 3 attempts: HTTP Error 404: Not Found"
   },
   {
     "symbol": "CLN26",
@@ -110,6 +122,10 @@
   {
     "symbol": "GCH26",
     "error": "Failed to fetch GCH26.CMX after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
+    "symbol": "KEZ26",
+    "error": "Failed to fetch KEZ26.CBT after 3 attempts: HTTP Error 404: Not Found"
   },
   {
     "symbol": "KEN26",
@@ -224,6 +240,10 @@
     "error": "Failed to fetch SIH26.CMX after 3 attempts: HTTP Error 404: Not Found"
   },
   {
+    "symbol": "ZMZ26",
+    "error": "Failed to fetch ZMZ26.CBT after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
     "symbol": "ZMU26",
     "error": "Failed to fetch ZMU26.CBT after 3 attempts: HTTP Error 404: Not Found"
   },
@@ -234,6 +254,10 @@
   {
     "symbol": "ZMH26",
     "error": "Failed to fetch ZMH26.CBT after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
+    "symbol": "ZLZ26",
+    "error": "Failed to fetch ZLZ26.CBT after 3 attempts: HTTP Error 404: Not Found"
   },
   {
     "symbol": "ZLU26",
@@ -266,6 +290,10 @@
   {
     "symbol": "SBV26",
     "error": "Failed to fetch SBV26.NYB after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
+    "symbol": "ZWZ26",
+    "error": "Failed to fetch ZWZ26.CBT after 3 attempts: HTTP Error 404: Not Found"
   },
   {
     "symbol": "ZWN26",
