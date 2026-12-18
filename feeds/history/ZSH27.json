@@ -2,30 +2,30 @@
   "symbol": "ZSH27",
   "commodity": "Soybeans",
   "month": "Mar27",
-  "updatedAt": "2026-12-18T09:52:16.781857-06:00",
+  "updatedAt": "2026-12-18T16:45:20.944922-06:00",
   "rows": [
     {
       "date": "2026-12-18",
-      "dailyHigh": "1268.5",
+      "dailyHigh": "1270.75",
       "dailyLow": "1256.5",
-      "dailyRange": "12",
-      "fullAchievement": "17.75",
-      "historicVol": "18.0%",
+      "dailyRange": "14.25",
+      "fullAchievement": "18.5",
+      "historicVol": "18.7%",
       "impliedVol": "",
-      "weeklyHigh": "1268.5",
+      "weeklyHigh": "1270.75",
       "weeklyLow": "1230.75",
-      "weeklyRange": "37.75",
+      "weeklyRange": "40",
       "sectionBreak": false,
       "dailyTarget": "16.75",
-      "nextDailyTarget": "14.25",
-      "dailyAchievement": "71.6%",
+      "nextDailyTarget": "14.75",
+      "dailyAchievement": "85.1%",
       "weeklyTarget": "39.25",
-      "nextWeeklyTarget": "34.75",
-      "weeklyAchievement": "96.2%",
+      "nextWeeklyTarget": "35.5",
+      "weeklyAchievement": "101.9%",
       "impliedVolTrend": "",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|3"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-17",
@@ -48,7 +48,7 @@
       "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|3"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-16",
@@ -71,7 +71,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|3"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-15",
@@ -94,7 +94,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|3"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-14",
@@ -117,7 +117,7 @@
       "impliedVolTrend": "down|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "down|3"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-12-11",
