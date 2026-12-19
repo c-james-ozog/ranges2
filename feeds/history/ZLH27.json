@@ -2,7 +2,7 @@
   "symbol": "ZLH27",
   "commodity": "Soybean Oil",
   "month": "Mar27",
-  "updatedAt": "2026-12-18T20:09:58.437050-06:00",
+  "updatedAt": "2026-12-18T23:47:55.016723-06:00",
   "rows": [
     {
       "date": "2026-12-18",
@@ -2509,7 +2509,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-07-16",
@@ -2532,7 +2532,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-07-15",
@@ -2555,7 +2555,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-07-14",
@@ -2578,7 +2578,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-07-13",
@@ -2601,7 +2601,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|1"
     },
     {
       "date": "2026-07-10",
@@ -2618,13 +2618,13 @@
       "dailyTarget": "1.29",
       "nextDailyTarget": "1.38",
       "dailyAchievement": "89.1%",
-      "weeklyTarget": "2.4",
+      "weeklyTarget": "",
       "nextWeeklyTarget": "3.08",
-      "weeklyAchievement": "186.7%",
+      "weeklyAchievement": "",
       "impliedVolTrend": "",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": ""
     },
     {
       "date": "2026-07-09",
@@ -2641,13 +2641,13 @@
       "dailyTarget": "1.32",
       "nextDailyTarget": "1.29",
       "dailyAchievement": "104.5%",
-      "weeklyTarget": "2.4",
+      "weeklyTarget": "",
       "nextWeeklyTarget": "",
-      "weeklyAchievement": "186.7%",
+      "weeklyAchievement": "",
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": ""
     },
     {
       "date": "2026-07-08",
@@ -2664,13 +2664,13 @@
       "dailyTarget": "0.94",
       "nextDailyTarget": "1.32",
       "dailyAchievement": "279.8%",
-      "weeklyTarget": "2.4",
+      "weeklyTarget": "",
       "nextWeeklyTarget": "",
-      "weeklyAchievement": "186.7%",
+      "weeklyAchievement": "",
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": ""
     },
     {
       "date": "2026-07-07",
@@ -2687,13 +2687,13 @@
       "dailyTarget": "0.96",
       "nextDailyTarget": "0.94",
       "dailyAchievement": "86.5%",
-      "weeklyTarget": "2.4",
+      "weeklyTarget": "",
       "nextWeeklyTarget": "",
-      "weeklyAchievement": "85.0%",
+      "weeklyAchievement": "",
       "impliedVolTrend": "",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": ""
     },
     {
       "date": "2026-07-06",
@@ -2710,13 +2710,13 @@
       "dailyTarget": "1.05",
       "nextDailyTarget": "0.96",
       "dailyAchievement": "142.9%",
-      "weeklyTarget": "2.4",
+      "weeklyTarget": "",
       "nextWeeklyTarget": "",
-      "weeklyAchievement": "62.5%",
+      "weeklyAchievement": "",
       "impliedVolTrend": "",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": ""
     },
     {
       "date": "2026-07-02",
@@ -2734,7 +2734,7 @@
       "nextDailyTarget": "1.05",
       "dailyAchievement": "125.8%",
       "weeklyTarget": "",
-      "nextWeeklyTarget": "2.4",
+      "nextWeeklyTarget": "",
       "weeklyAchievement": "",
       "impliedVolTrend": "",
       "underTargetStreak": 0,
@@ -2845,9 +2845,9 @@
       "weeklyLow": "64.36",
       "weeklyRange": "2.21",
       "sectionBreak": false,
-      "dailyTarget": "0.94",
+      "dailyTarget": "0.87",
       "nextDailyTarget": "1.19",
-      "dailyAchievement": "235.1%",
+      "dailyAchievement": "254.0%",
       "weeklyTarget": "",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "",
@@ -2861,16 +2861,16 @@
       "dailyHigh": "66.28",
       "dailyLow": "64.87",
       "dailyRange": "1.41",
-      "fullAchievement": "1.18",
-      "historicVol": "23.2%",
+      "fullAchievement": "1.09",
+      "historicVol": "21.5%",
       "impliedVol": "",
       "weeklyHigh": "66.55",
       "weeklyLow": "64.87",
       "weeklyRange": "1.68",
       "sectionBreak": false,
-      "dailyTarget": "1.22",
-      "nextDailyTarget": "0.94",
-      "dailyAchievement": "115.6%",
+      "dailyTarget": "",
+      "nextDailyTarget": "0.87",
+      "dailyAchievement": "",
       "weeklyTarget": "",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "",
@@ -2884,15 +2884,15 @@
       "dailyHigh": "66.55",
       "dailyLow": "65.71",
       "dailyRange": "0.84",
-      "fullAchievement": "1.52",
-      "historicVol": "29.5%",
+      "fullAchievement": "",
+      "historicVol": "",
       "impliedVol": "",
       "weeklyHigh": "66.55",
-      "weeklyLow": "65.23",
-      "weeklyRange": "1.32",
+      "weeklyLow": "65.49",
+      "weeklyRange": "1.06",
       "sectionBreak": false,
       "dailyTarget": "",
-      "nextDailyTarget": "1.22",
+      "nextDailyTarget": "",
       "dailyAchievement": "",
       "weeklyTarget": "",
       "nextWeeklyTarget": "",
@@ -2906,37 +2906,14 @@
       "date": "2026-06-22",
       "dailyHigh": "66.52",
       "dailyLow": "65.49",
-      "dailyRange": "1.29",
+      "dailyRange": "1.03",
       "fullAchievement": "",
       "historicVol": "",
       "impliedVol": "",
       "weeklyHigh": "66.52",
-      "weeklyLow": "65.23",
-      "weeklyRange": "1.29",
+      "weeklyLow": "65.49",
+      "weeklyRange": "1.03",
       "sectionBreak": true,
-      "dailyTarget": "",
-      "nextDailyTarget": "",
-      "dailyAchievement": "",
-      "weeklyTarget": "",
-      "nextWeeklyTarget": "",
-      "weeklyAchievement": "",
-      "impliedVolTrend": "",
-      "underTargetStreak": 0,
-      "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": ""
-    },
-    {
-      "date": "2026-06-18",
-      "dailyHigh": "66.56",
-      "dailyLow": "64.13",
-      "dailyRange": "2.43",
-      "fullAchievement": "",
-      "historicVol": "",
-      "impliedVol": "",
-      "weeklyHigh": "66.56",
-      "weeklyLow": "64.13",
-      "weeklyRange": "2.43",
-      "sectionBreak": false,
       "dailyTarget": "",
       "nextDailyTarget": "",
       "dailyAchievement": "",
