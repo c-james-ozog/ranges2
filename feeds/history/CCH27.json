@@ -2,7 +2,7 @@
   "symbol": "CCH27",
   "commodity": "Cocoa",
   "month": "Mar27",
-  "updatedAt": "2026-12-18T23:47:55.016723-06:00",
+  "updatedAt": "2026-12-20T19:01:56.860460-06:00",
   "rows": [
     {
       "date": "2026-12-18",
@@ -10,8 +10,8 @@
       "dailyLow": "537",
       "dailyRange": "285",
       "fullAchievement": "236",
-      "historicVol": "54.2%",
-      "impliedVol": "",
+      "historicVol": "54.0%",
+      "impliedVol": "44.0%",
       "weeklyHigh": "5655",
       "weeklyLow": "5043",
       "weeklyRange": "612",
@@ -22,7 +22,7 @@
       "weeklyTarget": "434",
       "nextWeeklyTarget": "505",
       "weeklyAchievement": "141.0%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "up|2"

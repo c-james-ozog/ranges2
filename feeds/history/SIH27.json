@@ -2,7 +2,7 @@
   "symbol": "SIH27",
   "commodity": "Silver",
   "month": "Mar27",
-  "updatedAt": "2026-12-18T23:47:55.016723-06:00",
+  "updatedAt": "2026-12-20T19:01:56.860460-06:00",
   "rows": [
     {
       "date": "2026-12-18",
@@ -11,7 +11,7 @@
       "dailyRange": "1.395",
       "fullAchievement": "1.82",
       "historicVol": "54.0%",
-      "impliedVol": "",
+      "impliedVol": "44.9%",
       "weeklyHigh": "44.335",
       "weeklyLow": "41.54",
       "weeklyRange": "2.795",
@@ -22,7 +22,7 @@
       "weeklyTarget": "5.32",
       "nextWeeklyTarget": "4.105",
       "weeklyAchievement": "52.5%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|2",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|3"

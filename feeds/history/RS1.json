@@ -2,8 +2,31 @@
   "symbol": "RS1",
   "commodity": "Canola Oil",
   "month": "Cont.",
-  "updatedAt": "2026-12-18T23:47:55.016723-06:00",
+  "updatedAt": "2026-12-20T19:01:56.860460-06:00",
   "rows": [
+    {
+      "date": "2026-12-18",
+      "dailyHigh": "784.8",
+      "dailyLow": "765",
+      "dailyRange": "19.8",
+      "fullAchievement": "19.6",
+      "historicVol": "31.9%",
+      "impliedVol": "17.6%",
+      "weeklyHigh": "784.8",
+      "weeklyLow": "739.3",
+      "weeklyRange": "45.5",
+      "sectionBreak": false,
+      "dailyTarget": "16",
+      "nextDailyTarget": "15.7",
+      "dailyAchievement": "123.8%",
+      "weeklyTarget": "28.3",
+      "nextWeeklyTarget": "35.8",
+      "weeklyAchievement": "160.8%",
+      "impliedVolTrend": "down|1",
+      "underTargetStreak": 0,
+      "weeklyUnderTargetStreak": 0,
+      "weeklyTrend": "up|3"
+    },
     {
       "date": "2026-12-17",
       "dailyHigh": "779.6",
@@ -25,7 +48,7 @@
       "impliedVolTrend": "up|4",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|3"
     },
     {
       "date": "2026-12-16",
@@ -48,7 +71,7 @@
       "impliedVolTrend": "up|3",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|3"
     },
     {
       "date": "2026-12-15",
@@ -71,7 +94,7 @@
       "impliedVolTrend": "up|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|3"
     },
     {
       "date": "2026-12-14",
@@ -94,7 +117,7 @@
       "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|2"
+      "weeklyTrend": "up|3"
     },
     {
       "date": "2026-12-11",
