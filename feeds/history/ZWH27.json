@@ -2,7 +2,7 @@
   "symbol": "ZWH27",
   "commodity": "Wheat",
   "month": "Mar27",
-  "updatedAt": "2026-12-21T13:15:56.330138-06:00",
+  "updatedAt": "2026-12-21T18:33:05.016803-06:00",
   "rows": [
     {
       "date": "2026-12-21",
@@ -10,8 +10,8 @@
       "dailyLow": "553.5",
       "dailyRange": "11.5",
       "fullAchievement": "10.5",
-      "historicVol": "24.0%",
-      "impliedVol": "",
+      "historicVol": "24.1%",
+      "impliedVol": "25.7%",
       "weeklyHigh": "562",
       "weeklyLow": "550.5",
       "weeklyRange": "11.5",
@@ -22,7 +22,7 @@
       "weeklyTarget": "26.5",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "43.4%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|1"

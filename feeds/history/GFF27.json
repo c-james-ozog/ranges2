@@ -2,7 +2,7 @@
   "symbol": "GFF27",
   "commodity": "Feeder Cattle",
   "month": "Jan27",
-  "updatedAt": "2026-12-21T13:15:56.330138-06:00",
+  "updatedAt": "2026-12-21T18:33:05.016803-06:00",
   "rows": [
     {
       "date": "2026-12-21",
@@ -11,7 +11,7 @@
       "dailyRange": "6.5",
       "fullAchievement": "5.225",
       "historicVol": "20.6%",
-      "impliedVol": "",
+      "impliedVol": "14.6%",
       "weeklyHigh": "324.075",
       "weeklyLow": "317.575",
       "weeklyRange": "6.5",
@@ -22,7 +22,7 @@
       "weeklyTarget": "11.375",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "57.1%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "up|1"

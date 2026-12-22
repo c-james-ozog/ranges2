@@ -2,7 +2,7 @@
   "symbol": "ZSH27",
   "commodity": "Soybeans",
   "month": "Mar27",
-  "updatedAt": "2026-12-21T13:15:56.330138-06:00",
+  "updatedAt": "2026-12-21T18:33:05.016803-06:00",
   "rows": [
     {
       "date": "2026-12-21",
@@ -10,8 +10,8 @@
       "dailyLow": "1275.5",
       "dailyRange": "29",
       "fullAchievement": "23",
-      "historicVol": "22.8%",
-      "impliedVol": "",
+      "historicVol": "22.9%",
+      "impliedVol": "17.6%",
       "weeklyHigh": "1298",
       "weeklyLow": "1269",
       "weeklyRange": "29",
@@ -22,7 +22,7 @@
       "weeklyTarget": "35.5",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "81.7%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "up|4",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "up|1"
