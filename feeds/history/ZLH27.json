@@ -2,7 +2,7 @@
   "symbol": "ZLH27",
   "commodity": "Soybean Oil",
   "month": "Mar27",
-  "updatedAt": "2026-12-23T10:45:43.284984-06:00",
+  "updatedAt": "2026-12-23T17:43:12.054013-06:00",
   "rows": [
     {
       "date": "2026-12-23",
@@ -10,8 +10,8 @@
       "dailyLow": "57.52",
       "dailyRange": "1.43",
       "fullAchievement": "1.22",
-      "historicVol": "26.9%",
-      "impliedVol": "",
+      "historicVol": "26.8%",
+      "impliedVol": "24.9%",
       "weeklyHigh": "59.97",
       "weeklyLow": "57.52",
       "weeklyRange": "2.45",
@@ -22,7 +22,7 @@
       "weeklyTarget": "3.35",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "73.1%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|3",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "up|1"
