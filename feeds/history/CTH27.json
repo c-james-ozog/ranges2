@@ -2,7 +2,7 @@
   "symbol": "CTH27",
   "commodity": "Cotton",
   "month": "Mar27",
-  "updatedAt": "2026-12-22T17:48:40.374562-06:00",
+  "updatedAt": "2026-12-22T18:44:10.979830-06:00",
   "rows": [
     {
       "date": "2026-12-22",
@@ -11,7 +11,7 @@
       "dailyRange": "1.07",
       "fullAchievement": "2.09",
       "historicVol": "29.6%",
-      "impliedVol": "",
+      "impliedVol": "25.1%",
       "weeklyHigh": "92.4",
       "weeklyLow": "89.26",
       "weeklyRange": "3.14",
@@ -22,7 +22,7 @@
       "weeklyTarget": "5.17",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "60.7%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|2",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|2"

@@ -2,16 +2,16 @@
   "symbol": "HOH27",
   "commodity": "Heating Oil",
   "month": "Mar27",
-  "updatedAt": "2026-12-22T17:48:40.374562-06:00",
+  "updatedAt": "2026-12-22T18:44:10.979830-06:00",
   "rows": [
     {
       "date": "2026-12-22",
       "dailyHigh": "3.4041",
-      "dailyLow": "3.4036",
+      "dailyLow": "3.396",
       "dailyRange": "0.0928",
       "fullAchievement": "0.0731",
       "historicVol": "27.5%",
-      "impliedVol": "",
+      "impliedVol": "40.7%",
       "weeklyHigh": "3.4041",
       "weeklyLow": "3.2909",
       "weeklyRange": "0.1132",
@@ -22,7 +22,7 @@
       "weeklyTarget": "0.3101",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "36.5%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "up|1",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|2"

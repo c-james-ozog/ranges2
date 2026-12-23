@@ -2,7 +2,7 @@
   "symbol": "ZMH27",
   "commodity": "Soybean Meal",
   "month": "Mar27",
-  "updatedAt": "2026-12-22T17:48:40.374562-06:00",
+  "updatedAt": "2026-12-22T18:44:10.979830-06:00",
   "rows": [
     {
       "date": "2026-12-22",
@@ -11,7 +11,7 @@
       "dailyRange": "11.9",
       "fullAchievement": "10.1",
       "historicVol": "37.9%",
-      "impliedVol": "",
+      "impliedVol": "20.0%",
       "weeklyHigh": "352.2",
       "weeklyLow": "339.2",
       "weeklyRange": "13",
@@ -22,7 +22,7 @@
       "weeklyTarget": "13.6",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "95.6%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|3"

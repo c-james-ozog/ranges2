@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-22T23:49:43.694603Z",
+  "builtAt": "2026-12-23T00:45:08.751137Z",
   "commodities": {
     "Copper": {
       "contracts": [
@@ -8,7 +8,7 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-23",
           "dte": 44,
-          "underlyingPrice": 5.488,
+          "underlyingPrice": 5.487,
           "atmStrike": 385.0,
           "atmIV": null,
           "atmIVPct": null,
@@ -529,17 +529,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-23",
           "dte": 44,
-          "underlyingPrice": 3618.7,
-          "atmStrike": 3620.0,
-          "atmIV": 0.302768,
-          "atmIVPct": "30.3%",
+          "underlyingPrice": 3617.5,
+          "atmStrike": 3615.0,
+          "atmIV": 0.303627,
+          "atmIVPct": "30.4%",
           "ivSource": "CME (Black-76)",
-          "expectedMovePrice": 380.4014,
-          "expectedMoveFmt": "$380",
-          "expectedMovePct": "10.51%",
+          "expectedMovePrice": 381.3532,
+          "expectedMoveFmt": "$381",
+          "expectedMovePct": "10.54%",
           "expectedMoveRange": {
-            "low": 3238.2986,
-            "high": 3999.1014
+            "low": 3236.1468,
+            "high": 3998.8532
           },
           "topOIStrikes": [
             {
@@ -3172,17 +3172,17 @@
           "month": "Mar27",
           "optionsExpiration": "2027-02-23",
           "dte": 44,
-          "underlyingPrice": 41.775,
+          "underlyingPrice": 41.74,
           "atmStrike": 41.75,
-          "atmIV": 0.542828,
+          "atmIV": 0.543061,
           "atmIVPct": "54.3%",
           "ivSource": "CME (Black-76)",
-          "expectedMovePrice": 7.8733,
+          "expectedMovePrice": 7.8701,
           "expectedMoveFmt": "$7.87",
-          "expectedMovePct": "18.85%",
+          "expectedMovePct": "18.86%",
           "expectedMoveRange": {
-            "low": 33.9017,
-            "high": 49.6483
+            "low": 33.8699,
+            "high": 49.6101
           },
           "topOIStrikes": [
             {
@@ -4718,15 +4718,15 @@
           "dte": 42,
           "underlyingPrice": 443.25,
           "atmStrike": 445.0,
-          "atmIV": 0.245857,
-          "atmIVPct": "24.6%",
+          "atmIV": 0.24781,
+          "atmIVPct": "24.8%",
           "ivSource": "ETF (CORN)",
-          "expectedMovePrice": 36.9666,
-          "expectedMoveFmt": "37.0\u00a2",
-          "expectedMovePct": "8.34%",
+          "expectedMovePrice": 37.2605,
+          "expectedMoveFmt": "37.3\u00a2",
+          "expectedMovePct": "8.41%",
           "expectedMoveRange": {
-            "low": 406.2834,
-            "high": 480.2166
+            "low": 405.9895,
+            "high": 480.5105
           },
           "topOIStrikes": [
             {
@@ -5298,15 +5298,15 @@
           "dte": 242,
           "underlyingPrice": 443.25,
           "atmStrike": 440.0,
-          "atmIV": 0.270027,
-          "atmIVPct": "27.0%",
+          "atmIV": 0.271003,
+          "atmIVPct": "27.1%",
           "ivSource": "ETF (CORN)",
-          "expectedMovePrice": 97.4578,
-          "expectedMoveFmt": "97.5\u00a2",
-          "expectedMovePct": "21.99%",
+          "expectedMovePrice": 97.8102,
+          "expectedMoveFmt": "97.8\u00a2",
+          "expectedMovePct": "22.07%",
           "expectedMoveRange": {
-            "low": 345.7922,
-            "high": 540.7078
+            "low": 345.4398,
+            "high": 541.0602
           },
           "topOIStrikes": [
             {
@@ -5769,15 +5769,15 @@
           "dte": 42,
           "underlyingPrice": 594.5,
           "atmStrike": 595.0,
-          "atmIV": 0.310065,
-          "atmIVPct": "31.0%",
+          "atmIV": 0.312507,
+          "atmIVPct": "31.3%",
           "ivSource": "ETF (WEAT)",
-          "expectedMovePrice": 62.5295,
-          "expectedMoveFmt": "62.5\u00a2",
-          "expectedMovePct": "10.52%",
+          "expectedMovePrice": 63.0218,
+          "expectedMoveFmt": "63.0\u00a2",
+          "expectedMovePct": "10.60%",
           "expectedMoveRange": {
-            "low": 531.9705,
-            "high": 657.0295
+            "low": 531.4782,
+            "high": 657.5218
           },
           "topOIStrikes": [
             {
@@ -6386,15 +6386,15 @@
           "dte": 42,
           "underlyingPrice": 1265.75,
           "atmStrike": 1270.0,
-          "atmIV": 0.29737,
-          "atmIVPct": "29.7%",
+          "atmIV": 0.299812,
+          "atmIVPct": "30.0%",
           "ivSource": "ETF (SOYB)",
-          "expectedMovePrice": 127.68,
-          "expectedMoveFmt": "127.7\u00a2",
-          "expectedMovePct": "10.09%",
+          "expectedMovePrice": 128.728,
+          "expectedMoveFmt": "128.7\u00a2",
+          "expectedMovePct": "10.17%",
           "expectedMoveRange": {
-            "low": 1138.07,
-            "high": 1393.43
+            "low": 1137.022,
+            "high": 1394.478
           },
           "topOIStrikes": [
             {
@@ -7011,15 +7011,15 @@
           "dte": 217,
           "underlyingPrice": 1265.75,
           "atmStrike": 1270.0,
-          "atmIV": 0.197762,
+          "atmIV": 0.198494,
           "atmIVPct": "19.8%",
           "ivSource": "ETF (SOYB)",
-          "expectedMovePrice": 193.0079,
-          "expectedMoveFmt": "193.0\u00a2",
-          "expectedMovePct": "15.25%",
+          "expectedMovePrice": 193.7218,
+          "expectedMoveFmt": "193.7\u00a2",
+          "expectedMovePct": "15.30%",
           "expectedMoveRange": {
-            "low": 1072.7421,
-            "high": 1458.7579
+            "low": 1072.0282,
+            "high": 1459.4718
           },
           "topOIStrikes": [
             {
@@ -8509,15 +8509,15 @@
           "dte": 42,
           "underlyingPrice": 548.75,
           "atmStrike": 550.0,
-          "atmIV": 0.310065,
-          "atmIVPct": "31.0%",
+          "atmIV": 0.312507,
+          "atmIVPct": "31.3%",
           "ivSource": "ETF (WEAT)",
-          "expectedMovePrice": 57.7175,
-          "expectedMoveFmt": "57.7\u00a2",
-          "expectedMovePct": "10.52%",
+          "expectedMovePrice": 58.1719,
+          "expectedMoveFmt": "58.2\u00a2",
+          "expectedMovePct": "10.60%",
           "expectedMoveRange": {
-            "low": 491.0325,
-            "high": 606.4675
+            "low": 490.5781,
+            "high": 606.9219
           },
           "topOIStrikes": [
             {
