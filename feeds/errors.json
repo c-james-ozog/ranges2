@@ -322,5 +322,9 @@
   {
     "symbol": "ZWU26",
     "error": "Failed to fetch ZWU26.CBT after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
+    "symbol": "ZNZ26",
+    "error": "Failed to fetch ZNZ26.CBT after 3 attempts: HTTP Error 404: Not Found"
   }
 ]
