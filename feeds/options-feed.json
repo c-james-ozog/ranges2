@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T02:32:10.789087Z",
+  "builtAt": "2026-12-25T03:04:53.178489Z",
   "commodities": {
     "Copper": {
       "contracts": [
@@ -4747,15 +4747,15 @@
           "dte": 40,
           "underlyingPrice": 445.75,
           "atmStrike": 445.0,
-          "atmIV": 1e-05,
-          "atmIVPct": "0.0%",
+          "atmIV": 0.26075,
+          "atmIVPct": "26.1%",
           "ivSource": "ETF (CORN)",
-          "expectedMovePrice": 0.0013,
-          "expectedMoveFmt": "0.0\u00a2",
-          "expectedMovePct": "0.00%",
+          "expectedMovePrice": 38.4767,
+          "expectedMoveFmt": "38.5\u00a2",
+          "expectedMovePct": "8.63%",
           "expectedMoveRange": {
-            "low": 445.7487,
-            "high": 445.7513
+            "low": 407.2733,
+            "high": 484.2267
           },
           "topOIStrikes": [
             {
@@ -5327,15 +5327,15 @@
           "dte": 240,
           "underlyingPrice": 445.75,
           "atmStrike": 450.0,
-          "atmIV": 0.500493,
-          "atmIVPct": "50.0%",
+          "atmIV": 0.272102,
+          "atmIVPct": "27.2%",
           "ivSource": "ETF (CORN)",
-          "expectedMovePrice": 180.9041,
-          "expectedMoveFmt": "180.9\u00a2",
-          "expectedMovePct": "40.58%",
+          "expectedMovePrice": 98.3516,
+          "expectedMoveFmt": "98.4\u00a2",
+          "expectedMovePct": "22.06%",
           "expectedMoveRange": {
-            "low": 264.8459,
-            "high": 626.6541
+            "low": 347.3984,
+            "high": 544.1016
           },
           "topOIStrikes": [
             {
@@ -6389,15 +6389,15 @@
           "dte": 40,
           "underlyingPrice": 1276.5,
           "atmStrike": 1280.0,
-          "atmIV": 1.500002,
-          "atmIVPct": "150.0%",
+          "atmIV": 0.323981,
+          "atmIVPct": "32.4%",
           "ivSource": "ETF (SOYB)",
-          "expectedMovePrice": 633.8639,
-          "expectedMoveFmt": "633.9\u00a2",
-          "expectedMovePct": "49.66%",
+          "expectedMovePrice": 136.9072,
+          "expectedMoveFmt": "136.9\u00a2",
+          "expectedMovePct": "10.73%",
           "expectedMoveRange": {
-            "low": 642.6361,
-            "high": 1910.3639
+            "low": 1139.5928,
+            "high": 1413.4072
           },
           "topOIStrikes": [
             {
@@ -7014,15 +7014,15 @@
           "dte": 215,
           "underlyingPrice": 1276.5,
           "atmStrike": 1280.0,
-          "atmIV": 0.687015,
-          "atmIVPct": "68.7%",
+          "atmIV": 0.268562,
+          "atmIVPct": "26.9%",
           "ivSource": "ETF (SOYB)",
-          "expectedMovePrice": 673.0691,
-          "expectedMoveFmt": "673.1\u00a2",
-          "expectedMovePct": "52.73%",
+          "expectedMovePrice": 263.1109,
+          "expectedMoveFmt": "263.1\u00a2",
+          "expectedMovePct": "20.61%",
           "expectedMoveRange": {
-            "low": 603.4309,
-            "high": 1949.5691
+            "low": 1013.3891,
+            "high": 1539.6109
           },
           "topOIStrikes": [
             {
