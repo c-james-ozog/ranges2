@@ -2,7 +2,7 @@
   "symbol": "HGH27",
   "commodity": "Copper",
   "month": "Mar27",
-  "updatedAt": "2026-12-26T00:49:39.619659-06:00",
+  "updatedAt": "2026-12-26T13:38:19.318718-06:00",
   "rows": [
     {
       "date": "2026-12-24",
@@ -11,7 +11,7 @@
       "dailyRange": "0.0765",
       "fullAchievement": "0.09",
       "historicVol": "20.9%",
-      "impliedVol": "",
+      "impliedVol": "26.3%",
       "weeklyHigh": "5.548",
       "weeklyLow": "5.409",
       "weeklyRange": "0.139",
@@ -22,7 +22,7 @@
       "weeklyTarget": "0.264",
       "nextWeeklyTarget": "0.232",
       "weeklyAchievement": "52.7%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|3",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|4"

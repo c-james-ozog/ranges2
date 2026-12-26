@@ -2,7 +2,7 @@
   "symbol": "NQH27",
   "commodity": "Nasdaq 100 E-Mini",
   "month": "Mar27",
-  "updatedAt": "2026-12-26T00:49:39.619659-06:00",
+  "updatedAt": "2026-12-26T13:38:19.318718-06:00",
   "rows": [
     {
       "date": "2026-12-24",
@@ -11,7 +11,7 @@
       "dailyRange": "331.75",
       "fullAchievement": "550.75",
       "historicVol": "24.9%",
-      "impliedVol": "",
+      "impliedVol": "20.1%",
       "weeklyHigh": "28389.5",
       "weeklyLow": "27577.75",
       "weeklyRange": "811.75",
@@ -22,7 +22,7 @@
       "weeklyTarget": "1625.5",
       "nextWeeklyTarget": "1548.5",
       "weeklyAchievement": "49.9%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|3",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|1"

@@ -2,7 +2,7 @@
   "symbol": "ESH27",
   "commodity": "S&P 500 E-Mini",
   "month": "Mar27",
-  "updatedAt": "2026-12-26T00:49:39.619659-06:00",
+  "updatedAt": "2026-12-26T13:38:19.318718-06:00",
   "rows": [
     {
       "date": "2026-12-24",
@@ -11,7 +11,7 @@
       "dailyRange": "59.75",
       "fullAchievement": "82.75",
       "historicVol": "14.1%",
-      "impliedVol": "",
+      "impliedVol": "14.0%",
       "weeklyHigh": "7499.75",
       "weeklyLow": "7344.25",
       "weeklyRange": "155.5",
@@ -22,7 +22,7 @@
       "weeklyTarget": "323.25",
       "nextWeeklyTarget": "321",
       "weeklyAchievement": "48.1%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "down|2",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|1"
