@@ -2,7 +2,7 @@
   "symbol": "NGH27",
   "commodity": "Natural Gas",
   "month": "Mar27",
-  "updatedAt": "2026-12-31T11:54:56.767058-06:00",
+  "updatedAt": "2026-12-31T12:00:34.043580-06:00",
   "rows": [
     {
       "date": "2026-12-31",
@@ -11,7 +11,7 @@
       "dailyRange": "2.142",
       "fullAchievement": "0.754",
       "historicVol": "458.5%",
-      "impliedVol": "",
+      "impliedVol": "60.9%",
       "weeklyHigh": "2.336",
       "weeklyLow": "0",
       "weeklyRange": "2.336",
@@ -34,7 +34,7 @@
       "dailyRange": "0.064",
       "fullAchievement": "0.093",
       "historicVol": "55.6%",
-      "impliedVol": "",
+      "impliedVol": "60.9%",
       "weeklyHigh": "2.336",
       "weeklyLow": "2.132",
       "weeklyRange": "0.204",
@@ -45,7 +45,7 @@
       "weeklyTarget": "0.197",
       "nextWeeklyTarget": "",
       "weeklyAchievement": "103.6%",
-      "impliedVolTrend": "",
+      "impliedVolTrend": "up|1",
       "underTargetStreak": 2,
       "weeklyUnderTargetStreak": 0,
       "weeklyTrend": "down|1"
