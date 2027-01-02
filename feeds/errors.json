@@ -36,6 +36,10 @@
     "error": "Failed to fetch KCH26.NYB after 3 attempts: HTTP Error 404: Not Found"
   },
   {
+    "symbol": "HGZ26",
+    "error": "Failed to fetch HGZ26.CMX after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
     "symbol": "HGV26",
     "error": "Failed to fetch HGV26.CMX after 3 attempts: HTTP Error 404: Not Found"
   },
@@ -102,6 +106,10 @@
   {
     "symbol": "GFK26",
     "error": "Failed to fetch GFK26.CME after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
+    "symbol": "GCZ26",
+    "error": "Failed to fetch GCZ26.CMX after 3 attempts: HTTP Error 404: Not Found"
   },
   {
     "symbol": "GCV26",
@@ -230,6 +238,10 @@
   {
     "symbol": "ESM26",
     "error": "Failed to fetch ESM26.CME after 3 attempts: HTTP Error 404: Not Found"
+  },
+  {
+    "symbol": "SIZ26",
+    "error": "Failed to fetch SIZ26.CMX after 3 attempts: HTTP Error 404: Not Found"
   },
   {
     "symbol": "SIV26",
