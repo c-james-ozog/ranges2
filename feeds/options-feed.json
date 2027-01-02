@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T03:29:20.675728Z",
+  "builtAt": "2027-01-02T07:19:08.745716Z",
   "commodities": {
     "Copper": {
       "contracts": [
@@ -49,65 +49,9 @@
               "totalOI": 1958
             }
           ],
-          "oiGainers": [
-            {
-              "strike": 580.0,
-              "type": "call",
-              "oiChange": 535,
-              "oiPctChange": 73.2,
-              "currentOI": 1266,
-              "priorOI": 731,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 500.0,
-              "type": "put",
-              "oiChange": 144,
-              "oiPctChange": 10.7,
-              "currentOI": 1485,
-              "priorOI": 1341,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 600.0,
-              "type": "call",
-              "oiChange": 125,
-              "oiPctChange": 5.4,
-              "currentOI": 2426,
-              "priorOI": 2301,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 665.0,
-              "type": "call",
-              "oiChange": 103,
-              "oiPctChange": 302.9,
-              "currentOI": 137,
-              "priorOI": 34,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 485.0,
-              "type": "put",
-              "oiChange": -353,
-              "oiPctChange": -39.8,
-              "currentOI": 534,
-              "priorOI": 887,
-              "priorDate": "2026-12-25"
-            }
-          ],
-          "oiLosers": [
-            {
-              "strike": 485.0,
-              "type": "put",
-              "oiChange": -353,
-              "oiPctChange": -39.8,
-              "currentOI": 534,
-              "priorOI": 887,
-              "priorDate": "2026-12-25"
-            }
-          ],
-          "oiCompareDate": "2026-12-25",
+          "oiGainers": [],
+          "oiLosers": [],
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -650,97 +594,33 @@
             {
               "strike": 3850.0,
               "type": "call",
-              "oiChange": 606,
-              "oiPctChange": 81.3,
+              "oiChange": 597,
+              "oiPctChange": 79.2,
               "currentOI": 1351,
-              "priorOI": 745,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 4000.0,
-              "type": "call",
-              "oiChange": 460,
-              "oiPctChange": 32.2,
-              "currentOI": 1887,
-              "priorOI": 1427,
-              "priorDate": "2026-12-25"
+              "priorOI": 754,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 3700.0,
               "type": "call",
-              "oiChange": 293,
-              "oiPctChange": 138.2,
+              "oiChange": 289,
+              "oiPctChange": 133.8,
               "currentOI": 505,
-              "priorOI": 212,
-              "priorDate": "2026-12-25"
+              "priorOI": 216,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 4100.0,
+              "strike": 4000.0,
               "type": "call",
-              "oiChange": 178,
-              "oiPctChange": 6.7,
-              "currentOI": 2826,
-              "priorOI": 2648,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 3550.0,
-              "type": "put",
-              "oiChange": 156,
-              "oiPctChange": 36.4,
-              "currentOI": 584,
-              "priorOI": 428,
-              "priorDate": "2026-12-25"
+              "oiChange": 245,
+              "oiPctChange": 14.9,
+              "currentOI": 1887,
+              "priorOI": 1642,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiLosers": [
-            {
-              "strike": 3500.0,
-              "type": "put",
-              "oiChange": -504,
-              "oiPctChange": -19.5,
-              "currentOI": 2087,
-              "priorOI": 2591,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 4300.0,
-              "type": "call",
-              "oiChange": -502,
-              "oiPctChange": -24.0,
-              "currentOI": 1592,
-              "priorOI": 2094,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 3125.0,
-              "type": "put",
-              "oiChange": -494,
-              "oiPctChange": -80.6,
-              "currentOI": 119,
-              "priorOI": 613,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 3900.0,
-              "type": "call",
-              "oiChange": -366,
-              "oiPctChange": -27.7,
-              "currentOI": 953,
-              "priorOI": 1319,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 3750.0,
-              "type": "call",
-              "oiChange": -171,
-              "oiPctChange": -9.8,
-              "currentOI": 1566,
-              "priorOI": 1737,
-              "priorDate": "2026-12-25"
-            }
-          ],
-          "oiCompareDate": "2026-12-25",
+          "oiLosers": [],
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -3333,61 +3213,15 @@
             {
               "strike": 26.0,
               "type": "put",
-              "oiChange": 478,
-              "oiPctChange": 15933.3,
+              "oiChange": 300,
+              "oiPctChange": 165.7,
               "currentOI": 481,
-              "priorOI": 3,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 39.0,
-              "type": "put",
-              "oiChange": 101,
-              "oiPctChange": 148.5,
-              "currentOI": 169,
-              "priorOI": 68,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 70.0,
-              "type": "call",
-              "oiChange": -204,
-              "oiPctChange": -5.8,
-              "currentOI": 3307,
-              "priorOI": 3511,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 65.0,
-              "type": "call",
-              "oiChange": -296,
-              "oiPctChange": -16.0,
-              "currentOI": 1554,
-              "priorOI": 1850,
-              "priorDate": "2026-12-25"
+              "priorOI": 181,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiLosers": [
-            {
-              "strike": 65.0,
-              "type": "call",
-              "oiChange": -296,
-              "oiPctChange": -16.0,
-              "currentOI": 1554,
-              "priorOI": 1850,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 70.0,
-              "type": "call",
-              "oiChange": -204,
-              "oiPctChange": -5.8,
-              "currentOI": 3307,
-              "priorOI": 3511,
-              "priorDate": "2026-12-25"
-            }
-          ],
-          "oiCompareDate": "2026-12-25",
+          "oiLosers": [],
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -4940,67 +4774,76 @@
             {
               "strike": 440.0,
               "type": "put",
-              "oiChange": 4037,
+              "oiChange": 4030,
               "oiPctChange": 22.8,
               "currentOI": 21725,
-              "priorOI": 17688,
-              "priorDate": "2026-12-25"
+              "priorOI": 17695,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 450.0,
               "type": "call",
-              "oiChange": 2019,
-              "oiPctChange": 15.0,
+              "oiChange": 1184,
+              "oiPctChange": 8.3,
               "currentOI": 15460,
-              "priorOI": 13441,
-              "priorDate": "2026-12-25"
+              "priorOI": 14276,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 480.0,
+              "strike": 475.0,
               "type": "call",
-              "oiChange": 990,
-              "oiPctChange": 4.1,
-              "currentOI": 25278,
-              "priorOI": 24288,
-              "priorDate": "2026-12-25"
+              "oiChange": 776,
+              "oiPctChange": 7.3,
+              "currentOI": 11341,
+              "priorOI": 10565,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 420.0,
+              "strike": 455.0,
+              "type": "call",
+              "oiChange": 249,
+              "oiPctChange": 4.6,
+              "currentOI": 5704,
+              "priorOI": 5455,
+              "priorDate": "2026-12-31"
+            },
+            {
+              "strike": 445.0,
               "type": "put",
-              "oiChange": 536,
-              "oiPctChange": 7.0,
-              "currentOI": 8230,
-              "priorOI": 7694,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 500.0,
-              "type": "call",
-              "oiChange": 413,
-              "oiPctChange": 1.1,
-              "currentOI": 37373,
-              "priorOI": 36960,
-              "priorDate": "2026-12-25"
+              "oiChange": 125,
+              "oiPctChange": 1.7,
+              "currentOI": 7648,
+              "priorOI": 7523,
+              "priorDate": "2026-12-31"
             }
           ],
           "oiLosers": [
             {
               "strike": 550.0,
               "type": "put",
-              "oiChange": -2510,
-              "oiPctChange": -68.8,
+              "oiChange": -2485,
+              "oiPctChange": -68.6,
               "currentOI": 1136,
-              "priorOI": 3646,
-              "priorDate": "2026-12-25"
+              "priorOI": 3621,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 560.0,
+              "strike": 420.0,
+              "type": "put",
+              "oiChange": -307,
+              "oiPctChange": -3.6,
+              "currentOI": 8230,
+              "priorOI": 8537,
+              "priorDate": "2026-12-31"
+            },
+            {
+              "strike": 555.0,
               "type": "put",
               "oiChange": -253,
-              "oiPctChange": -77.6,
-              "currentOI": 73,
-              "priorOI": 326,
-              "priorDate": "2026-12-25"
+              "oiPctChange": -67.6,
+              "currentOI": 121,
+              "priorOI": 374,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 565.0,
@@ -5009,28 +4852,19 @@
               "oiPctChange": -74.1,
               "currentOI": 88,
               "priorOI": 340,
-              "priorDate": "2026-12-25"
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 555.0,
+              "strike": 560.0,
               "type": "put",
-              "oiChange": -245,
-              "oiPctChange": -66.9,
-              "currentOI": 121,
-              "priorOI": 366,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 460.0,
-              "type": "call",
-              "oiChange": -214,
-              "oiPctChange": -1.1,
-              "currentOI": 19399,
-              "priorOI": 19613,
-              "priorDate": "2026-12-25"
+              "oiChange": -190,
+              "oiPctChange": -72.2,
+              "currentOI": 73,
+              "priorOI": 263,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiCompareDate": "2026-12-25",
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -5520,81 +5354,63 @@
           ],
           "oiGainers": [
             {
-              "strike": 500.0,
+              "strike": 480.0,
               "type": "call",
-              "oiChange": 917,
-              "oiPctChange": 6.9,
-              "currentOI": 14182,
-              "priorOI": 13265,
-              "priorDate": "2026-12-25"
+              "oiChange": 261,
+              "oiPctChange": 9.4,
+              "currentOI": 3039,
+              "priorOI": 2778,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 440.0,
               "type": "put",
-              "oiChange": 849,
-              "oiPctChange": 21.2,
+              "oiChange": 246,
+              "oiPctChange": 5.3,
               "currentOI": 4854,
-              "priorOI": 4005,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 480.0,
-              "type": "call",
-              "oiChange": 396,
-              "oiPctChange": 15.0,
-              "currentOI": 3039,
-              "priorOI": 2643,
-              "priorDate": "2026-12-25"
+              "priorOI": 4608,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 580.0,
               "type": "call",
-              "oiChange": 290,
-              "oiPctChange": 30.8,
+              "oiChange": 224,
+              "oiPctChange": 22.2,
               "currentOI": 1231,
-              "priorOI": 941,
-              "priorDate": "2026-12-25"
+              "priorOI": 1007,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 450.0,
               "type": "put",
-              "oiChange": 234,
-              "oiPctChange": 3.1,
+              "oiChange": 168,
+              "oiPctChange": 2.2,
               "currentOI": 7706,
-              "priorOI": 7472,
-              "priorDate": "2026-12-25"
+              "priorOI": 7538,
+              "priorDate": "2026-12-31"
+            },
+            {
+              "strike": 470.0,
+              "type": "put",
+              "oiChange": -561,
+              "oiPctChange": -13.3,
+              "currentOI": 3649,
+              "priorOI": 4210,
+              "priorDate": "2026-12-31"
             }
           ],
           "oiLosers": [
             {
               "strike": 470.0,
               "type": "put",
-              "oiChange": -544,
-              "oiPctChange": -13.0,
+              "oiChange": -561,
+              "oiPctChange": -13.3,
               "currentOI": 3649,
-              "priorOI": 4193,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 550.0,
-              "type": "call",
-              "oiChange": -249,
-              "oiPctChange": -1.6,
-              "currentOI": 14993,
-              "priorOI": 15242,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 490.0,
-              "type": "call",
-              "oiChange": -118,
-              "oiPctChange": -4.4,
-              "currentOI": 2538,
-              "priorOI": 2656,
-              "priorDate": "2026-12-25"
+              "priorOI": 4210,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiCompareDate": "2026-12-25",
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -6023,38 +5839,9 @@
               "totalOI": 1755
             }
           ],
-          "oiGainers": [
-            {
-              "strike": 650.0,
-              "type": "call",
-              "oiChange": 188,
-              "oiPctChange": 18.1,
-              "currentOI": 1228,
-              "priorOI": 1040,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 850.0,
-              "type": "put",
-              "oiChange": -128,
-              "oiPctChange": -85.3,
-              "currentOI": 22,
-              "priorOI": 150,
-              "priorDate": "2026-12-25"
-            }
-          ],
-          "oiLosers": [
-            {
-              "strike": 850.0,
-              "type": "put",
-              "oiChange": -128,
-              "oiPctChange": -85.3,
-              "currentOI": 22,
-              "priorOI": 150,
-              "priorDate": "2026-12-25"
-            }
-          ],
-          "oiCompareDate": "2026-12-25",
+          "oiGainers": [],
+          "oiLosers": [],
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -6640,99 +6427,72 @@
           ],
           "oiGainers": [
             {
-              "strike": 1120.0,
-              "type": "put",
-              "oiChange": 1399,
-              "oiPctChange": 125.6,
-              "currentOI": 2513,
-              "priorOI": 1114,
-              "priorDate": "2026-12-25"
+              "strike": 1350.0,
+              "type": "call",
+              "oiChange": 225,
+              "oiPctChange": 1.7,
+              "currentOI": 13719,
+              "priorOI": 13494,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 1260.0,
+              "strike": 1240.0,
               "type": "put",
-              "oiChange": 803,
-              "oiPctChange": 21.2,
-              "currentOI": 4586,
-              "priorOI": 3783,
-              "priorDate": "2026-12-25"
+              "oiChange": 142,
+              "oiPctChange": 3.2,
+              "currentOI": 4606,
+              "priorOI": 4464,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 1370.0,
               "type": "call",
-              "oiChange": 779,
-              "oiPctChange": 74.8,
+              "oiChange": 102,
+              "oiPctChange": 5.9,
               "currentOI": 1820,
-              "priorOI": 1041,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 1300.0,
-              "type": "call",
-              "oiChange": 754,
-              "oiPctChange": 3.7,
-              "currentOI": 21277,
-              "priorOI": 20523,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 1200.0,
-              "type": "put",
-              "oiChange": 752,
-              "oiPctChange": 17.8,
-              "currentOI": 4966,
-              "priorOI": 4214,
-              "priorDate": "2026-12-25"
-            }
-          ],
-          "oiLosers": [
-            {
-              "strike": 1280.0,
-              "type": "call",
-              "oiChange": -712,
-              "oiPctChange": -14.6,
-              "currentOI": 4161,
-              "priorOI": 4873,
-              "priorDate": "2026-12-25"
+              "priorOI": 1718,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 1450.0,
               "type": "call",
-              "oiChange": -455,
-              "oiPctChange": -6.0,
+              "oiChange": -100,
+              "oiPctChange": -1.4,
               "currentOI": 7107,
-              "priorOI": 7562,
-              "priorDate": "2026-12-25"
+              "priorOI": 7207,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 1340.0,
+              "strike": 1300.0,
               "type": "call",
-              "oiChange": -407,
-              "oiPctChange": -9.2,
-              "currentOI": 4012,
-              "priorOI": 4419,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 1220.0,
-              "type": "put",
-              "oiChange": -385,
-              "oiPctChange": -11.7,
-              "currentOI": 2895,
-              "priorOI": 3280,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 1170.0,
-              "type": "put",
-              "oiChange": -172,
-              "oiPctChange": -8.8,
-              "currentOI": 1791,
-              "priorOI": 1963,
-              "priorDate": "2026-12-25"
+              "oiChange": -262,
+              "oiPctChange": -1.2,
+              "currentOI": 21277,
+              "priorOI": 21539,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiCompareDate": "2026-12-25",
+          "oiLosers": [
+            {
+              "strike": 1300.0,
+              "type": "call",
+              "oiChange": -262,
+              "oiPctChange": -1.2,
+              "currentOI": 21277,
+              "priorOI": 21539,
+              "priorDate": "2026-12-31"
+            },
+            {
+              "strike": 1450.0,
+              "type": "call",
+              "oiChange": -100,
+              "oiPctChange": -1.4,
+              "currentOI": 7107,
+              "priorOI": 7207,
+              "priorDate": "2026-12-31"
+            }
+          ],
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -7278,84 +7038,39 @@
               "oiPctChange": 83.2,
               "currentOI": 339,
               "priorOI": 185,
-              "priorDate": "2026-12-25"
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 1360.0,
               "type": "call",
-              "oiChange": 131,
-              "oiPctChange": 40.3,
+              "oiChange": 129,
+              "oiPctChange": 39.4,
               "currentOI": 456,
-              "priorOI": 325,
-              "priorDate": "2026-12-25"
+              "priorOI": 327,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 1250.0,
-              "type": "call",
-              "oiChange": -106,
-              "oiPctChange": -21.2,
-              "currentOI": 395,
-              "priorOI": 501,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 1170.0,
+              "strike": 1040.0,
               "type": "put",
-              "oiChange": -124,
-              "oiPctChange": -25.1,
-              "currentOI": 370,
-              "priorOI": 494,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 1340.0,
-              "type": "call",
-              "oiChange": -155,
-              "oiPctChange": -15.5,
-              "currentOI": 848,
-              "priorOI": 1003,
-              "priorDate": "2026-12-25"
+              "oiChange": -100,
+              "oiPctChange": -4.6,
+              "currentOI": 2093,
+              "priorOI": 2193,
+              "priorDate": "2026-12-31"
             }
           ],
           "oiLosers": [
             {
               "strike": 1040.0,
               "type": "put",
-              "oiChange": -425,
-              "oiPctChange": -16.9,
+              "oiChange": -100,
+              "oiPctChange": -4.6,
               "currentOI": 2093,
-              "priorOI": 2518,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 1340.0,
-              "type": "call",
-              "oiChange": -155,
-              "oiPctChange": -15.5,
-              "currentOI": 848,
-              "priorOI": 1003,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 1170.0,
-              "type": "put",
-              "oiChange": -124,
-              "oiPctChange": -25.1,
-              "currentOI": 370,
-              "priorOI": 494,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 1250.0,
-              "type": "call",
-              "oiChange": -106,
-              "oiPctChange": -21.2,
-              "currentOI": 395,
-              "priorOI": 501,
-              "priorDate": "2026-12-25"
+              "priorOI": 2193,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiCompareDate": "2026-12-25",
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -7746,99 +7461,63 @@
           ],
           "oiGainers": [
             {
-              "strike": 380.0,
-              "type": "call",
-              "oiChange": 614,
-              "oiPctChange": 41.3,
-              "currentOI": 2102,
-              "priorOI": 1488,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 330.0,
+              "strike": 335.0,
               "type": "put",
-              "oiChange": 263,
-              "oiPctChange": 6.8,
-              "currentOI": 4132,
-              "priorOI": 3869,
-              "priorDate": "2026-12-25"
+              "oiChange": 152,
+              "oiPctChange": 10.4,
+              "currentOI": 1607,
+              "priorOI": 1455,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 385.0,
               "type": "call",
-              "oiChange": 256,
-              "oiPctChange": 28.4,
+              "oiChange": 107,
+              "oiPctChange": 10.2,
               "currentOI": 1156,
-              "priorOI": 900,
-              "priorDate": "2026-12-25"
+              "priorOI": 1049,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 340.0,
+              "strike": 350.0,
               "type": "call",
-              "oiChange": 175,
-              "oiPctChange": 12.3,
-              "currentOI": 1595,
-              "priorOI": 1420,
-              "priorDate": "2026-12-25"
+              "oiChange": -214,
+              "oiPctChange": -5.2,
+              "currentOI": 3915,
+              "priorOI": 4129,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 450.0,
-              "type": "call",
-              "oiChange": 160,
-              "oiPctChange": 29.9,
-              "currentOI": 695,
-              "priorOI": 535,
-              "priorDate": "2026-12-25"
+              "strike": 320.0,
+              "type": "put",
+              "oiChange": -650,
+              "oiPctChange": -9.4,
+              "currentOI": 6237,
+              "priorOI": 6887,
+              "priorDate": "2026-12-31"
             }
           ],
           "oiLosers": [
             {
               "strike": 320.0,
               "type": "put",
-              "oiChange": -557,
-              "oiPctChange": -8.2,
+              "oiChange": -650,
+              "oiPctChange": -9.4,
               "currentOI": 6237,
-              "priorOI": 6794,
-              "priorDate": "2026-12-25"
+              "priorOI": 6887,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 350.0,
               "type": "call",
-              "oiChange": -449,
-              "oiPctChange": -10.3,
+              "oiChange": -214,
+              "oiPctChange": -5.2,
               "currentOI": 3915,
-              "priorOI": 4364,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 280.0,
-              "type": "put",
-              "oiChange": -445,
-              "oiPctChange": -35.8,
-              "currentOI": 797,
-              "priorOI": 1242,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 370.0,
-              "type": "call",
-              "oiChange": -221,
-              "oiPctChange": -8.1,
-              "currentOI": 2516,
-              "priorOI": 2737,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 365.0,
-              "type": "call",
-              "oiChange": -153,
-              "oiPctChange": -3.4,
-              "currentOI": 4289,
-              "priorOI": 4442,
-              "priorDate": "2026-12-25"
+              "priorOI": 4129,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiCompareDate": "2026-12-25",
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -8194,90 +7873,17 @@
           ],
           "oiGainers": [
             {
-              "strike": 5700.0,
-              "type": "put",
-              "oiChange": 480,
-              "oiPctChange": 27.0,
-              "currentOI": 2255,
-              "priorOI": 1775,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 6200.0,
-              "type": "call",
-              "oiChange": 203,
-              "oiPctChange": 4.6,
-              "currentOI": 4646,
-              "priorOI": 4443,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 6300.0,
-              "type": "call",
-              "oiChange": 160,
-              "oiPctChange": 4.4,
-              "currentOI": 3786,
-              "priorOI": 3626,
-              "priorDate": "2026-12-25"
-            },
-            {
               "strike": 5600.0,
               "type": "put",
-              "oiChange": 141,
-              "oiPctChange": 9.4,
+              "oiChange": 109,
+              "oiPctChange": 7.1,
               "currentOI": 1641,
-              "priorOI": 1500,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 5350.0,
-              "type": "put",
-              "oiChange": 108,
-              "oiPctChange": 87.1,
-              "currentOI": 232,
-              "priorOI": 124,
-              "priorDate": "2026-12-25"
+              "priorOI": 1532,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiLosers": [
-            {
-              "strike": 5200.0,
-              "type": "put",
-              "oiChange": -232,
-              "oiPctChange": -13.8,
-              "currentOI": 1455,
-              "priorOI": 1687,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 5900.0,
-              "type": "call",
-              "oiChange": -202,
-              "oiPctChange": -23.4,
-              "currentOI": 663,
-              "priorOI": 865,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 6600.0,
-              "type": "call",
-              "oiChange": -119,
-              "oiPctChange": -5.9,
-              "currentOI": 1895,
-              "priorOI": 2014,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 6100.0,
-              "type": "call",
-              "oiChange": -113,
-              "oiPctChange": -3.9,
-              "currentOI": 2781,
-              "priorOI": 2894,
-              "priorDate": "2026-12-25"
-            }
-          ],
-          "oiCompareDate": "2026-12-25",
+          "oiLosers": [],
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -8838,99 +8444,45 @@
           ],
           "oiGainers": [
             {
-              "strike": 550.0,
+              "strike": 600.0,
               "type": "call",
-              "oiChange": 626,
-              "oiPctChange": 48.9,
-              "currentOI": 1905,
-              "priorOI": 1279,
-              "priorDate": "2026-12-25"
+              "oiChange": 201,
+              "oiPctChange": 6.0,
+              "currentOI": 3566,
+              "priorOI": 3365,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 535.0,
-              "type": "put",
-              "oiChange": 529,
-              "oiPctChange": 32.8,
-              "currentOI": 2140,
-              "priorOI": 1611,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 515.0,
-              "type": "put",
-              "oiChange": 493,
-              "oiPctChange": 58.4,
-              "currentOI": 1337,
-              "priorOI": 844,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 525.0,
-              "type": "put",
-              "oiChange": 463,
-              "oiPctChange": 43.6,
-              "currentOI": 1525,
-              "priorOI": 1062,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 540.0,
-              "type": "put",
-              "oiChange": 361,
+              "strike": 620.0,
+              "type": "call",
+              "oiChange": 197,
               "oiPctChange": 12.7,
-              "currentOI": 3203,
-              "priorOI": 2842,
-              "priorDate": "2026-12-25"
-            }
-          ],
-          "oiLosers": [
-            {
-              "strike": 570.0,
-              "type": "put",
-              "oiChange": -410,
-              "oiPctChange": -15.7,
-              "currentOI": 2207,
-              "priorOI": 2617,
-              "priorDate": "2026-12-25"
+              "currentOI": 1753,
+              "priorOI": 1556,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 640.0,
               "type": "call",
-              "oiChange": -305,
-              "oiPctChange": -9.0,
+              "oiChange": -300,
+              "oiPctChange": -8.9,
               "currentOI": 3080,
-              "priorOI": 3385,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 920.0,
-              "type": "call",
-              "oiChange": -239,
-              "oiPctChange": -37.6,
-              "currentOI": 397,
-              "priorOI": 636,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 580.0,
-              "type": "call",
-              "oiChange": -231,
-              "oiPctChange": -21.9,
-              "currentOI": 823,
-              "priorOI": 1054,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 790.0,
-              "type": "put",
-              "oiChange": -136,
-              "oiPctChange": -90.7,
-              "currentOI": 14,
-              "priorOI": 150,
-              "priorDate": "2026-12-25"
+              "priorOI": 3380,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiCompareDate": "2026-12-25",
+          "oiLosers": [
+            {
+              "strike": 640.0,
+              "type": "call",
+              "oiChange": -300,
+              "oiPctChange": -8.9,
+              "currentOI": 3080,
+              "priorOI": 3380,
+              "priorDate": "2026-12-31"
+            }
+          ],
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -9586,99 +9138,72 @@
           ],
           "oiGainers": [
             {
-              "strike": 32600.0,
-              "type": "put",
-              "oiChange": 453,
-              "oiPctChange": 110.8,
-              "currentOI": 862,
-              "priorOI": 409,
-              "priorDate": "2026-12-25"
+              "strike": 34000.0,
+              "type": "call",
+              "oiChange": 116,
+              "oiPctChange": 6.0,
+              "currentOI": 2035,
+              "priorOI": 1919,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 32800.0,
               "type": "put",
-              "oiChange": 170,
-              "oiPctChange": 49.0,
+              "oiChange": 107,
+              "oiPctChange": 26.1,
               "currentOI": 517,
-              "priorOI": 347,
-              "priorDate": "2026-12-25"
+              "priorOI": 410,
+              "priorDate": "2026-12-31"
+            },
+            {
+              "strike": 32000.0,
+              "type": "call",
+              "oiChange": 106,
+              "oiPctChange": 15.0,
+              "currentOI": 813,
+              "priorOI": 707,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 32200.0,
-              "type": "call",
-              "oiChange": -101,
-              "oiPctChange": -9.1,
-              "currentOI": 1005,
-              "priorOI": 1106,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 33800.0,
-              "type": "call",
-              "oiChange": -108,
-              "oiPctChange": -23.0,
-              "currentOI": 361,
-              "priorOI": 469,
-              "priorDate": "2026-12-25"
+              "type": "put",
+              "oiChange": -100,
+              "oiPctChange": -13.9,
+              "currentOI": 622,
+              "priorOI": 722,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 31800.0,
               "type": "put",
-              "oiChange": -137,
-              "oiPctChange": -26.4,
+              "oiChange": -138,
+              "oiPctChange": -26.6,
               "currentOI": 381,
-              "priorOI": 518,
-              "priorDate": "2026-12-25"
+              "priorOI": 519,
+              "priorDate": "2026-12-31"
             }
           ],
           "oiLosers": [
             {
-              "strike": 34000.0,
-              "type": "call",
-              "oiChange": -425,
-              "oiPctChange": -17.3,
-              "currentOI": 2035,
-              "priorOI": 2460,
-              "priorDate": "2026-12-25"
+              "strike": 31800.0,
+              "type": "put",
+              "oiChange": -138,
+              "oiPctChange": -26.6,
+              "currentOI": 381,
+              "priorOI": 519,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 32000.0,
+              "strike": 32200.0,
               "type": "put",
-              "oiChange": -415,
-              "oiPctChange": -23.3,
-              "currentOI": 1364,
-              "priorOI": 1779,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 31000.0,
-              "type": "put",
-              "oiChange": -270,
-              "oiPctChange": -15.3,
-              "currentOI": 1498,
-              "priorOI": 1768,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 30000.0,
-              "type": "put",
-              "oiChange": -163,
-              "oiPctChange": -11.2,
-              "currentOI": 1290,
-              "priorOI": 1453,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 31200.0,
-              "type": "put",
-              "oiChange": -152,
-              "oiPctChange": -24.8,
-              "currentOI": 460,
-              "priorOI": 612,
-              "priorDate": "2026-12-25"
+              "oiChange": -100,
+              "oiPctChange": -13.9,
+              "currentOI": 622,
+              "priorOI": 722,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiCompareDate": "2026-12-25",
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -10979,99 +10504,99 @@
           ],
           "oiGainers": [
             {
-              "strike": 6000.0,
-              "type": "call",
-              "oiChange": 515,
-              "oiPctChange": 11.8,
-              "currentOI": 4896,
-              "priorOI": 4381,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 6800.0,
-              "type": "call",
-              "oiChange": 510,
-              "oiPctChange": 33.3,
-              "currentOI": 2040,
-              "priorOI": 1530,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 5900.0,
-              "type": "call",
-              "oiChange": 436,
-              "oiPctChange": 36.6,
-              "currentOI": 1628,
-              "priorOI": 1192,
-              "priorDate": "2026-12-25"
+              "strike": 5000.0,
+              "type": "put",
+              "oiChange": 201,
+              "oiPctChange": 13.6,
+              "currentOI": 1681,
+              "priorOI": 1480,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 5400.0,
               "type": "put",
-              "oiChange": 330,
-              "oiPctChange": 9.0,
+              "oiChange": 145,
+              "oiPctChange": 3.8,
               "currentOI": 3995,
-              "priorOI": 3665,
-              "priorDate": "2026-12-25"
+              "priorOI": 3850,
+              "priorDate": "2026-12-31"
+            },
+            {
+              "strike": 6100.0,
+              "type": "call",
+              "oiChange": 145,
+              "oiPctChange": 21.7,
+              "currentOI": 813,
+              "priorOI": 668,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 5600.0,
               "type": "call",
-              "oiChange": 215,
-              "oiPctChange": 3.8,
+              "oiChange": 116,
+              "oiPctChange": 2.0,
               "currentOI": 5840,
-              "priorOI": 5625,
-              "priorDate": "2026-12-25"
+              "priorOI": 5724,
+              "priorDate": "2026-12-31"
+            },
+            {
+              "strike": 6000.0,
+              "type": "call",
+              "oiChange": 100,
+              "oiPctChange": 2.1,
+              "currentOI": 4896,
+              "priorOI": 4796,
+              "priorDate": "2026-12-31"
             }
           ],
           "oiLosers": [
             {
-              "strike": 7600.0,
-              "type": "put",
-              "oiChange": -750,
-              "oiPctChange": -44.6,
-              "currentOI": 931,
-              "priorOI": 1681,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 6200.0,
-              "type": "call",
-              "oiChange": -634,
-              "oiPctChange": -16.2,
-              "currentOI": 3290,
-              "priorOI": 3924,
-              "priorDate": "2026-12-25"
-            },
-            {
               "strike": 7400.0,
               "type": "put",
-              "oiChange": -541,
-              "oiPctChange": -37.3,
+              "oiChange": -403,
+              "oiPctChange": -30.7,
               "currentOI": 908,
-              "priorOI": 1449,
-              "priorDate": "2026-12-25"
+              "priorOI": 1311,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 6000.0,
               "type": "put",
-              "oiChange": -445,
-              "oiPctChange": -11.4,
+              "oiChange": -293,
+              "oiPctChange": -7.8,
               "currentOI": 3443,
-              "priorOI": 3888,
-              "priorDate": "2026-12-25"
+              "priorOI": 3736,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 6600.0,
-              "type": "call",
-              "oiChange": -259,
-              "oiPctChange": -13.1,
-              "currentOI": 1716,
-              "priorOI": 1975,
-              "priorDate": "2026-12-25"
+              "strike": 8400.0,
+              "type": "put",
+              "oiChange": -224,
+              "oiPctChange": -7.5,
+              "currentOI": 2756,
+              "priorOI": 2980,
+              "priorDate": "2026-12-31"
+            },
+            {
+              "strike": 7600.0,
+              "type": "put",
+              "oiChange": -160,
+              "oiPctChange": -14.7,
+              "currentOI": 931,
+              "priorOI": 1091,
+              "priorDate": "2026-12-31"
+            },
+            {
+              "strike": 7100.0,
+              "type": "put",
+              "oiChange": -122,
+              "oiPctChange": -26.9,
+              "currentOI": 332,
+              "priorOI": 454,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiCompareDate": "2026-12-25",
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {
@@ -11497,99 +11022,81 @@
           ],
           "oiGainers": [
             {
-              "strike": 22500.0,
-              "type": "put",
-              "oiChange": 537,
-              "oiPctChange": 47.3,
-              "currentOI": 1673,
-              "priorOI": 1136,
-              "priorDate": "2026-12-25"
-            },
-            {
               "strike": 24000.0,
               "type": "call",
-              "oiChange": 514,
-              "oiPctChange": 11.4,
+              "oiChange": 777,
+              "oiPctChange": 18.4,
               "currentOI": 5006,
-              "priorOI": 4492,
-              "priorDate": "2026-12-25"
+              "priorOI": 4229,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 21700.0,
+              "strike": 22500.0,
               "type": "put",
-              "oiChange": 492,
-              "oiPctChange": 43.1,
-              "currentOI": 1634,
-              "priorOI": 1142,
-              "priorDate": "2026-12-25"
+              "oiChange": 325,
+              "oiPctChange": 24.1,
+              "currentOI": 1673,
+              "priorOI": 1348,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 23100.0,
               "type": "call",
-              "oiChange": 419,
-              "oiPctChange": 193.1,
+              "oiChange": 256,
+              "oiPctChange": 67.4,
               "currentOI": 636,
-              "priorOI": 217,
-              "priorDate": "2026-12-25"
+              "priorOI": 380,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 22100.0,
               "type": "put",
-              "oiChange": 405,
-              "oiPctChange": 58.4,
+              "oiChange": 238,
+              "oiPctChange": 27.6,
               "currentOI": 1099,
-              "priorOI": 694,
-              "priorDate": "2026-12-25"
+              "priorOI": 861,
+              "priorDate": "2026-12-31"
+            },
+            {
+              "strike": 23200.0,
+              "type": "call",
+              "oiChange": 230,
+              "oiPctChange": 14.8,
+              "currentOI": 1787,
+              "priorOI": 1557,
+              "priorDate": "2026-12-31"
             }
           ],
           "oiLosers": [
             {
-              "strike": 20900.0,
+              "strike": 22200.0,
               "type": "put",
-              "oiChange": -1318,
-              "oiPctChange": -56.6,
-              "currentOI": 1011,
-              "priorOI": 2329,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 22900.0,
-              "type": "call",
-              "oiChange": -1155,
-              "oiPctChange": -52.4,
-              "currentOI": 1048,
-              "priorOI": 2203,
-              "priorDate": "2026-12-25"
+              "oiChange": -428,
+              "oiPctChange": -11.4,
+              "currentOI": 3311,
+              "priorOI": 3739,
+              "priorDate": "2026-12-31"
             },
             {
               "strike": 22500.0,
               "type": "call",
-              "oiChange": -439,
-              "oiPctChange": -25.0,
+              "oiChange": -270,
+              "oiPctChange": -17.0,
               "currentOI": 1320,
-              "priorOI": 1759,
-              "priorDate": "2026-12-25"
+              "priorOI": 1590,
+              "priorDate": "2026-12-31"
             },
             {
-              "strike": 22000.0,
+              "strike": 21800.0,
               "type": "put",
-              "oiChange": -274,
-              "oiPctChange": -5.6,
-              "currentOI": 4588,
-              "priorOI": 4862,
-              "priorDate": "2026-12-25"
-            },
-            {
-              "strike": 22200.0,
-              "type": "call",
-              "oiChange": -266,
-              "oiPctChange": -28.3,
-              "currentOI": 673,
-              "priorOI": 939,
-              "priorDate": "2026-12-25"
+              "oiChange": -259,
+              "oiPctChange": -5.5,
+              "currentOI": 4408,
+              "priorOI": 4667,
+              "priorDate": "2026-12-31"
             }
           ],
-          "oiCompareDate": "2026-12-25",
+          "oiCompareDate": "2026-12-31",
           "oiHistoryAvailable": true,
           "todaySnapshot": [
             {

@@ -2,31 +2,8 @@
   "symbol": "BTC=F",
   "commodity": "Bitcoin",
   "month": "Cont.",
-  "updatedAt": "2027-01-01T21:28:16.527552-06:00",
+  "updatedAt": "2027-01-02T01:18:08.110015-06:00",
   "rows": [
-    {
-      "date": "2027-01-01",
-      "dailyHigh": "",
-      "dailyLow": "",
-      "dailyRange": "494",
-      "fullAchievement": "1754",
-      "historicVol": "475.3%",
-      "impliedVol": "",
-      "weeklyHigh": "50055",
-      "weeklyLow": "",
-      "weeklyRange": "50055",
-      "sectionBreak": false,
-      "dailyTarget": "1015",
-      "nextDailyTarget": "1403",
-      "dailyAchievement": "48.7%",
-      "weeklyTarget": "4045",
-      "nextWeeklyTarget": "1911",
-      "weeklyAchievement": "1237.5%",
-      "impliedVolTrend": "",
-      "underTargetStreak": 3,
-      "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
-    },
     {
       "date": "2026-12-31",
       "dailyHigh": "4973",
@@ -48,7 +25,7 @@
       "impliedVolTrend": "",
       "underTargetStreak": 2,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-12-30",
@@ -71,7 +48,7 @@
       "impliedVolTrend": "down|3",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-12-29",
@@ -94,7 +71,7 @@
       "impliedVolTrend": "down|2",
       "underTargetStreak": 0,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-12-28",
@@ -117,7 +94,7 @@
       "impliedVolTrend": "down|1",
       "underTargetStreak": 1,
       "weeklyUnderTargetStreak": 0,
-      "weeklyTrend": "up|1"
+      "weeklyTrend": "down|3"
     },
     {
       "date": "2026-12-24",
